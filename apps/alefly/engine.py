@@ -2312,6 +2312,33 @@ TENANT_CONFIGS = {
             ]
         }
     },
+    "tigres": {
+        "name": "Quiz para Fãs do Tigres",
+        "colors": [(0, 22, 51), (0, 10, 26), (0, 6, 15)],
+        "highlight_color": (248, 185, 35),
+        "slides_by_locale": {
+            "pt": [
+                ("Desafie seus conhecimentos **do Tigres**", "O quiz sobre títulos, ídolos e história de El Volcán"),
+                ("Perguntas sobre **títulos, ídolos e clássicos**", "Do Clásico Regiomontano aos grandes nomes do clube"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Tigres"),
+                ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
+                ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
+                ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
+                ("Travou? **Use uma dica**", "Uma ajuda por questão, quando você precisar"),
+                ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
+            ],
+            "es": [
+                ("Ponte a prueba con **Tigres**", "El quiz sobre títulos, ídolos e historia de El Volcán"),
+                ("Preguntas sobre **títulos, ídolos y clásicos**", "Del Clásico Regiomontano a los grandes nombres del club"),
+                ("Reta a un amigo **por enlace**", "Envíale la partida y descubre quién sabe más de Tigres"),
+                ("Tu puntaje al instante, **partida a partida**", "Puntos, porcentaje de acierto y evolución en cada ronda"),
+                ("El que más sabe **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
+                ("¿Te equivocaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
+                ("¿Te trabaste? **Usa una pista**", "Una ayuda por pregunta, cuando la necesites"),
+                ("Vuelve todos los días y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
+            ]
+        }
+    },
     "alhilal": {
         "name": "Quiz para Fãs do Al-Hilal",
         "colors": [(0, 17, 38), (0, 80, 179), (0, 6, 13)],
@@ -3938,6 +3965,7 @@ TENANT_STORE_LOCALE_OVERRIDES = {
     "clubamerica": {"es": "es-419"},
     "chivas": {"es": "es-419"},
     "cruzazul": {"es": "es-419"},
+    "tigres": {"es": "es-419"},
     "atleticomg": {"es": "es-419"},
     "cruzeiro": {"es": "es-419"},
     "internacional": {"es": "es-419"},
