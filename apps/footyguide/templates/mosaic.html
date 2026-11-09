@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>FootyGuide — Mosaico de Clubes</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 1206px;
+      height: 2622px;
+      background: #0a0907;
+      font-family: -apple-system, BlinkMacSystemFont, "Sora", sans-serif;
+      overflow: hidden;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      padding: 60px 48px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 999px;
+      padding: 12px 28px;
+      font-size: 28px;
+      font-weight: 600;
+      color: #00e676;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .title {
+      font-size: 56px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.15;
+      background: linear-gradient(180deg, #FFFFFF 0%, #A0A5B5 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-gap: 36px;
+      flex: 1;
+    }
+    .card {
+      position: relative;
+      background: #141311;
+      border-radius: 36px;
+      overflow: hidden;
+      border: 2px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.6);
+      display: flex;
+      flex-direction: column;
+    }
+    .card-header {
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .card-title {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .card-accent {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+    }
+    /* Club accents */
+    .card.flamengo { border-color: rgba(226, 44, 44, 0.35); }
+    .card.flamengo .card-accent { background: #e22c2c; box-shadow: 0 0 16px #e22c2c; }
+    .card.palmeiras { border-color: rgba(0, 168, 89, 0.35); }
+    .card.palmeiras .card-accent { background: #00a859; box-shadow: 0 0 16px #00a859; }
+    .card.corinthians { border-color: rgba(255, 255, 255, 0.35); }
+    .card.corinthians .card-accent { background: #ffffff; box-shadow: 0 0 16px #ffffff; }
+    .card.saopaulo { border-color: rgba(219, 39, 39, 0.35); }
+    .card.saopaulo .card-accent { background: #db2727; box-shadow: 0 0 16px #db2727; }
+
+    .card-preview {
+      flex: 1;
+      overflow: hidden;
+      position: relative;
+    }
+    .card-preview img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+      object-position: top center;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="badge-pill">⚡ Experiência Personalizada</div>
+    <div class="title">Seu time. Suas cores. Seus jogos.</div>
+  </div>
+
+  <div class="grid">
+    <div class="card flamengo">
+      <div class="card-header">
+        <span class="card-title">Flamengo</span>
+        <span class="card-accent"></span>
+      </div>
+      <div class="card-preview">
+        <img src="../assets/raw/web-myteam-flamengo.png" alt="Flamengo">
+      </div>
+    </div>
+
+    <div class="card palmeiras">
+      <div class="card-header">
+        <span class="card-title">Palmeiras</span>
+        <span class="card-accent"></span>
+      </div>
+      <div class="card-preview">
+        <img src="../assets/raw/web-myteam-palmeiras.png" alt="Palmeiras">
+      </div>
+    </div>
+
+    <div class="card corinthians">
+      <div class="card-header">
+        <span class="card-title">Corinthians</span>
+        <span class="card-accent"></span>
+      </div>
+      <div class="card-preview">
+        <img src="../assets/raw/web-myteam-corinthians.png" alt="Corinthians">
+      </div>
+    </div>
+
+    <div class="card saopaulo">
+      <div class="card-header">
+        <span class="card-title">São Paulo</span>
+        <span class="card-accent"></span>
+      </div>
+      <div class="card-preview">
+        <img src="../assets/raw/web-myteam-saopaulo.png" alt="São Paulo">
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>FootyGuide — Compartilhar</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 1206px;
+      height: 2622px;
+      background: #0a0907;
+      font-family: -apple-system, BlinkMacSystemFont, "Sora", sans-serif;
+      overflow: hidden;
+      color: #fff;
+      position: relative;
+    }
+    .background-screen {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.35) blur(6px);
+      transform: scale(1.02);
+    }
+    .container {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 60px 48px 120px;
+    }
+    .share-modal {
+      background: #141311;
+      border-radius: 44px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.85);
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+    .handle-bar {
+      width: 80px;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      align-self: center;
+      margin-bottom: 8px;
+    }
+    .modal-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .modal-title {
+      font-size: 38px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .modal-close {
+      width: 48px;
+      height: 48px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      color: rgba(255, 255, 255, 0.6);
+    }
+    .preview-card {
+      background: #0e0d0b;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .preview-img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .preview-info {
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .preview-title {
+      font-size: 32px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .preview-desc {
+      font-size: 26px;
+      color: #00e676;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .preview-link {
+      font-size: 22px;
+      color: rgba(255, 255, 255, 0.45);
+      font-weight: 500;
+    }
+    .share-targets {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      text-align: center;
+    }
+    .target-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .target-icon {
+      width: 110px;
+      height: 110px;
+      border-radius: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 44px;
+    }
+    .target-label {
+      font-size: 22px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.85);
+    }
+    .icon-whatsapp { background: #25d366; color: #fff; }
+    .icon-copy { background: rgba(255, 255, 255, 0.12); color: #fff; }
+    .icon-instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: #fff; }
+    .icon-more { background: rgba(255, 255, 255, 0.12); color: #fff; }
+  </style>
+</head>
+<body>
+  <img class="background-screen" src="../assets/raw/game-bg.png" alt="Background">
+
+  <div class="container">
+    <div class="share-modal">
+      <div class="handle-bar"></div>
+      <div class="modal-title-row">
+        <div class="modal-title">
+          <span>📤</span> Compartilhar Jogo
+        </div>
+        <div class="modal-close">✕</div>
+      </div>
+
+      <div class="preview-card">
+        <img class="preview-img" src="../assets/raw/match-og.png" alt="Preview da Partida">
+        <div class="preview-info">
+          <div class="preview-title">São Paulo x Corinthians</div>
+          <div class="preview-desc">📺 Onde assistir: TV Globo & Premiere</div>
+          <div class="preview-link">footyguide.app/jogo/saopaulo_vs_corinthians</div>
+        </div>
+      </div>
+
+      <div class="share-targets">
+        <div class="target-btn">
+          <div class="target-icon icon-whatsapp">💬</div>
+          <span class="target-label">WhatsApp</span>
+        </div>
+        <div class="target-btn">
+          <div class="target-icon icon-copy">🔗</div>
+          <span class="target-label">Copiar Link</span>
+        </div>
+        <div class="target-btn">
+          <div class="target-icon icon-instagram">📸</div>
+          <span class="target-label">Stories</span>
+        </div>
+        <div class="target-btn">
+          <div class="target-icon icon-more">•••</div>
+          <span class="target-label">Mais</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

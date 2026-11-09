@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>FootyGuide — Lembretes e Calendário</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 1206px;
+      height: 2622px;
+      background: #0a0907;
+      font-family: -apple-system, BlinkMacSystemFont, "Sora", sans-serif;
+      overflow: hidden;
+      color: #fff;
+      position: relative;
+    }
+    .background-screen {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.4) blur(4px);
+      transform: scale(1.02);
+    }
+    .container {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 100px 48px 120px;
+    }
+    /* Native OS Notification banner at top */
+    .system-notification {
+      background: rgba(26, 25, 23, 0.88);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border-radius: 40px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+      padding: 32px 36px;
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      animation: dropDown 0.6s ease-out;
+    }
+    .notif-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 20px;
+      background: #00e676;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 42px;
+      flex-shrink: 0;
+    }
+    .notif-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .notif-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 24px;
+      color: rgba(255, 255, 255, 0.6);
+      font-weight: 500;
+    }
+    .notif-title {
+      font-size: 30px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .notif-body {
+      font-size: 26px;
+      color: rgba(255, 255, 255, 0.85);
+      line-height: 1.3;
+    }
+
+    /* Native Calendar Confirmation Card */
+    .calendar-card {
+      background: #141311;
+      border-radius: 44px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.85);
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .check-circle {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: rgba(0, 230, 118, 0.15);
+      border: 2px solid #00e676;
+      color: #00e676;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+    .card-heading {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .card-title {
+      font-size: 34px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .card-subtitle {
+      font-size: 24px;
+      color: rgba(255, 255, 255, 0.6);
+    }
+    .event-details {
+      background: #0e0d0b;
+      border-radius: 28px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 28px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .event-row {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 26px;
+      color: rgba(255, 255, 255, 0.85);
+    }
+    .event-icon {
+      font-size: 32px;
+      width: 40px;
+      text-align: center;
+    }
+    .event-text strong {
+      color: #fff;
+      font-weight: 600;
+    }
+    .event-channel-tag {
+      display: inline-block;
+      background: rgba(0, 230, 118, 0.12);
+      color: #00e676;
+      border: 1px solid rgba(0, 230, 118, 0.3);
+      padding: 4px 14px;
+      border-radius: 8px;
+      font-size: 22px;
+      font-weight: 600;
+      margin-left: 8px;
+    }
+    .btn-action {
+      background: #00e676;
+      color: #05140b;
+      font-size: 30px;
+      font-weight: 700;
+      border-radius: 24px;
+      padding: 24px;
+      text-align: center;
+      cursor: pointer;
+      box-shadow: 0 12px 30px rgba(0, 230, 118, 0.3);
+    }
+  </style>
+</head>
+<body>
+  <img class="background-screen" src="../assets/raw/game-bg.png" alt="Background">
+
+  <div class="container">
+    <!-- OS Notification simulation -->
+    <div class="system-notification">
+      <div class="notif-icon">⚽</div>
+      <div class="notif-content">
+        <div class="notif-header">
+          <span>FOOTYGUIDE</span>
+          <span>Agora</span>
+        </div>
+        <div class="notif-title">Bola rola em 15 minutos!</div>
+        <div class="notif-body">São Paulo x Corinthians ao vivo na TV Globo e Premiere.</div>
+      </div>
+    </div>
+
+    <!-- Calendar Sync Card -->
+    <div class="calendar-card">
+      <div class="card-top">
+        <div class="check-circle">✓</div>
+        <div class="card-heading">
+          <div class="card-title">Adicionado ao Calendário</div>
+          <div class="card-subtitle">Sincronizado com sua agenda nativa</div>
+        </div>
+      </div>
+
+      <div class="event-details">
+        <div class="event-row">
+          <span class="event-icon">📅</span>
+          <span class="event-text"><strong>Domingo, 16:00</strong> • Brasileirão Série A</span>
+        </div>
+        <div class="event-row">
+          <span class="event-icon">📺</span>
+          <span class="event-text">Transmissão: <strong>TV Globo</strong> <span class="event-channel-tag">Premiere</span></span>
+        </div>
+        <div class="event-row">
+          <span class="event-icon">⏰</span>
+          <span class="event-text">Lembrete: <strong>15 min antes</strong> do apito inicial</span>
+        </div>
+      </div>
+
+      <div class="btn-action">
+        Concluído
+      </div>
+    </div>
+  </div>
+</body>
+</html>
