@@ -21,15 +21,16 @@ function loadSlides(locale) {
   return (CFG.copy[locale] || []).map((c, i) => {
     const fileName = names[i];
     const filePath = path.join(ASSETS, fileName);
+    const slideOverride = (CFG.slideSettings || [])[i] || {};
     const entry = {
       title: c.h,
       subtitle: c.s,
-      accent: CFG.accents[i % CFG.accents.length]
+      accent: CFG.accents[i % CFG.accents.length],
+      scale: slideOverride.scale,
+      x: slideOverride.x,
+      y: slideOverride.y,
+      rotation3D: slideOverride.rotation3D
     };
-
-    if (entry.title.length * 0.58 * baseSize > availWidth) {
-      entry.hSize = Math.max(64, Math.floor(availWidth / (entry.title.length * 0.58)));
-    }
 
     if (fs.existsSync(filePath)) {
       entry.imageDataUrl = 'data:image/png;base64,' +

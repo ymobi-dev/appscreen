@@ -48,26 +48,43 @@ const VARIANTS = {
         { color: '#050504', position: 100 }
       ],
       bgAngle: 160,
-      glow: { x: 0.5, y: 0.65, radius: 0.6, opacity: 45, color: '#00e676' },
+      glow: { x: 0.5, y: 0.70, radius: 0.6, opacity: 40, color: '#00e676' },
       noise: true,
       noiseIntensity: 4,
-      headlineSize: 88,
+      headlineSize: 76,
       headlineWeight: '800',
-      headlineColor: '#ffffff',
-      offsetY: 8,
-      lineHeight: 114,
-      subheadlineSize: 44,
-      subheadlineWeight: '500',
-      subheadlineColor: '#94a3b8',
-      subheadlineOpacity: 95,
-      scale: 72,
+      headlineColor: '#FFFFFF',
+      offsetY: 4.8,
+      lineHeight: 110,
+      subheadlineSize: 38,
+      subheadlineWeight: '600',
+      subheadlineColor: '#FFFFFF',
+      subheadlineOpacity: 100,
+      scale: 80,
       x: 50,
-      y: 84,
-      rotation3D: { x: -6, y: -8, z: 0 },
-      cornerRadius: 28
+      y: 132,
+      rotation3D: { x: -1, y: 0, z: 0 },
+      cornerRadius: 32
     }
   }
 };
+
+const slideSettings = [
+  // Slide 1: O Guia do Seu Clube - frontal e nítido
+  { scale: 80, x: 50, y: 132, rotation3D: { x: -1, y: -1, z: 0 } },
+  // Slide 2: Onde Assistir - perspectiva 3D dinâmica
+  { scale: 80, x: 50, y: 132, rotation3D: { x: -2, y: -4, z: 1 } },
+  // Slide 3: Compartilhar - perspectiva 3D espelhada
+  { scale: 80, x: 50, y: 132, rotation3D: { x: -2, y: 4, z: -1 } },
+  // Slide 4: Jogos de Hoje e da Semana - frontal direto para máxima legibilidade
+  { scale: 80, x: 50, y: 132, rotation3D: { x: -1, y: 0, z: 0 } },
+  // Slide 5: Tabela da Série A - frontal para números e colunas
+  { scale: 80, x: 50, y: 132, rotation3D: { x: -1, y: 0, z: 0 } },
+  // Slide 6: Guia por Canal - ângulo esportivo sutil
+  { scale: 80, x: 50, y: 132, rotation3D: { x: -2, y: -3, z: 0.5 } },
+  // Slide 7: Calendário Nativo - ângulo sutil
+  { scale: 80, x: 50, y: 132, rotation3D: { x: -2, y: 3, z: -0.5 } }
+];
 
 const PLATFORMS = {
   android: {
@@ -131,5 +148,6 @@ module.exports = {
 
   accents: active.accents,
   theme: active.theme,
+  slideSettings,
   copy
 };

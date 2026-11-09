@@ -15,19 +15,9 @@ async function render() {
 
   const templates = [
     {
-      file: 'mosaic.html',
-      outAndroid: 'slide-1-mosaic.png',
-      outIos: 'slide-1-mosaic.png'
-    },
-    {
       file: 'share.html',
       outAndroid: 'slide-3-share.png',
       outIos: 'slide-3-share.png'
-    },
-    {
-      file: 'calendar-alert.html',
-      outAndroid: 'slide-7-calendar.png',
-      outIos: 'slide-7-calendar.png'
     }
   ];
 
