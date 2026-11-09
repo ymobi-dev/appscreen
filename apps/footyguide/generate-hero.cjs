@@ -84,7 +84,11 @@ async function main() {
       const dataUrl = await page.evaluate(() => document.getElementById('preview-canvas').toDataURL('image/png'));
       const outPath = path.join(dir, `screenshot-${i + 1}.png`);
       fs.writeFileSync(outPath, Buffer.from(dataUrl.split(',')[1], 'base64'));
-      console.log(`  [${i + 1}/${count}] Generated ${outPath}`);
+
+      const jpegDataUrl = await page.evaluate(() => document.getElementById('preview-canvas').toDataURL('image/jpeg', 0.92));
+      const outJpegPath = path.join(dir, `screenshot-${i + 1}.jpg`);
+      fs.writeFileSync(outJpegPath, Buffer.from(jpegDataUrl.split(',')[1], 'base64'));
+      console.log(`  [${i + 1}/${count}] Generated ${outPath} & ${outJpegPath}`);
     }
 
     console.log(`✅ [${CFG.platform}] ${count} screenshots generated at: ${dir}`);
