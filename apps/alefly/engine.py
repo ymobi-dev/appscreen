@@ -705,11 +705,11 @@ TENANT_CONFIGS = {
         }
     },
     "enem-matematica": {
-        "name": "ENEM Matemática: Questões",
+        "name": "Matemática: Quiz para o Enem",
         "colors": [(3, 30, 20), (5, 50, 30), (2, 20, 15)],
         "highlight_color": (0, 229, 117),
         "slides": [
-            ("Domine a prova **de Matemática do ENEM**", "O simulado definitivo com questões oficiais e gabarito comentado"),
+            ("Treine **Matemática** para o Enem", "Quiz com questões de provas anteriores e gabarito comentado"),
             ("Questões sobre **álgebra, geometria e estatística**", "Do básico às questões que mais caem na prova"),
             ("Desafie um amigo **por link**", "Envie a partida e veja quem está mais preparado"),
             ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
@@ -720,11 +720,11 @@ TENANT_CONFIGS = {
         ]
     },
     "enem-portugues": {
-        "name": "ENEM Linguagens: Questões",
+        "name": "Linguagens: Quiz para o Enem",
         "colors": [(30, 24, 6), (55, 42, 10), (20, 16, 4)],
         "highlight_color": (255, 208, 67),
         "slides": [
-            ("Domine a prova **de Linguagens do ENEM**", "O simulado definitivo de Língua Portuguesa e Literatura"),
+            ("Treine **Linguagens** para o Enem", "Quiz de Língua Portuguesa e Literatura com questões comentadas"),
             ("Questões sobre **gramática, interpretação e literatura**", "Do básico às questões que mais caem na prova"),
             ("Desafie um amigo **por link**", "Envie a partida e veja quem está mais preparado"),
             ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
@@ -735,11 +735,11 @@ TENANT_CONFIGS = {
         ]
     },
     "enem-humanas": {
-        "name": "ENEM Humanas: Questões",
+        "name": "Humanas: Quiz para o Enem",
         "colors": [(20, 12, 35), (42, 25, 75), (14, 8, 25)],
         "highlight_color": (167, 139, 250),
         "slides": [
-            ("Domine a prova **de Ciências Humanas**", "O simulado definitivo de História, Geografia, Filosofia e Sociologia"),
+            ("Treine **Ciências Humanas** para o Enem", "Quiz de História, Geografia, Filosofia e Sociologia com questões comentadas"),
             ("Questões sobre **história, geografia e política**", "Do básico às questões que mais caem na prova"),
             ("Desafie um amigo **por link**", "Envie a partida e veja quem está mais preparado"),
             ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
@@ -750,11 +750,11 @@ TENANT_CONFIGS = {
         ]
     },
     "enem-natureza": {
-        "name": "ENEM Natureza: Questões",
+        "name": "Natureza: Quiz para o Enem",
         "colors": [(4, 25, 30), (10, 48, 55), (3, 18, 22)],
         "highlight_color": (20, 184, 166),
         "slides": [
-            ("Domine a prova **de Ciências da Natureza**", "O simulado definitivo de Biologia, Física e Química"),
+            ("Treine **Ciências da Natureza** para o Enem", "Quiz de Biologia, Física e Química com questões resolvidas"),
             ("Questões sobre **biologia, física e química**", "Do básico às questões que mais caem na prova"),
             ("Desafie um amigo **por link**", "Envie a partida e veja quem está mais preparado"),
             ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
