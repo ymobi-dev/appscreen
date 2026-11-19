@@ -765,14 +765,14 @@ TENANT_CONFIGS = {
         ]
     },
     "manchesterunited": {
-        "name": "Quiz para Fãs do Manchester United",
+        "name": "Red Devils: Quiz de Futebol",
         "colors": [(51, 0, 0), (218, 2, 14), (13, 0, 0)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Manchester United**", "O quiz definitivo sobre títulos, ídolos e história dos Red Devils"),
-                ("Perguntas sobre **títulos, ídolos e clássicos**", "De Cristiano Ronaldo a Bruno Fernandes e ao elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Manchester United"),
+                ("Desafie seus conhecimentos **dos Red Devils**", "O quiz definitivo sobre títulos, ídolos e história dos Red Devils"),
+                ("Perguntas sobre **títulos, ídolos e clássicos**", "De ídolos históricos ao elenco atual"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais dos Red Devils"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -780,9 +780,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Manchester United** knowledge", "The ultimate quiz on titles, legends and Red Devils history"),
-                ("Questions on **titles, legends and rivalries**", "From Cristiano Ronaldo to Bruno Fernandes and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Manchester United best"),
+                ("Test your **Red Devils** knowledge", "The ultimate quiz on titles, legends and Red Devils history"),
+                ("Questions on **titles, legends and rivalries**", "From all-time legends to today's squad"),
+                ("Challenge a friend **by link**", "Send the match and see who knows the Red Devils best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -790,9 +790,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Manchester United**", "El quiz definitivo sobre títulos, leyendas e historia de los Red Devils"),
-                ("Preguntas sobre **títulos, ídolos y rivalidades**", "De Cristiano Ronaldo a Bruno Fernandes y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Manchester United"),
+                ("Desafía tus conocimientos **de los Red Devils**", "El quiz definitivo sobre títulos, leyendas e historia de los Red Devils"),
+                ("Preguntas sobre **títulos, ídolos y rivalidades**", "De los ídolos de siempre a la plantilla actual"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de los Red Devils"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La resposta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -800,9 +800,9 @@ TENANT_CONFIGS = {
                 ("Vuelve cada día y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "id": [
-                ("Uji pengetahuanmu tentang **Manchester United**", "Kuis definitif tentang gelar, legenda, dan sejarah Red Devils"),
-                ("Pertanyaan tentang **gelar, ikon, dan rivalitas**", "Dari Cristiano Ronaldo hingga Bruno Fernandes dan skuad saat ini"),
-                ("Tantang teman **lewat tautan**", "Kirim pertandingan dan buktikan siapa yang paling tahu tentang Manchester United"),
+                ("Uji pengetahuanmu tentang **Red Devils**", "Kuis definitif tentang gelar, legenda, dan sejarah Red Devils"),
+                ("Pertanyaan tentang **gelar, ikon, dan rivalitas**", "Dari ikon sepanjang masa hingga skuad saat ini"),
+                ("Tantang teman **lewat tautan**", "Kirim pertandingan dan buktikan siapa yang paling tahu tentang Red Devils"),
                 ("Skormu langsung muncul, **ronde demi ronde**", "Poin, akurasi, dan progres di setiap putaran"),
                 ("Yang paling tahu **berada di puncak**", "Peringkat langsung antara kamu dan teman-temanmu"),
                 ("Salah jawab? Jawabannya ada **penjelasannya**", "Setiap soal menampilkan jawaban yang benar beserta alasannya"),
@@ -810,9 +810,9 @@ TENANT_CONFIGS = {
                 ("Kembali tiap hari dan **jaga rentetanmu**", "Rentetan harian, peringkat, dan riwayat pertandinganmu")
             ],
             "ar": [
-                ("اختبر معلوماتك عن **مانشستر يونايتد**", "الكويز الشامل عن الألقاب، أساطير الشياطين الحمر وتاريخ أولد ترافورد"),
-                ("أسئلة عن **البطولات، الأساطير والكلاسيكيات**", "من كريستيانو رونالدو إلى برونو فيرنانديز والتشكيلة الحالية"),
-                ("تحدَّ صديقاً **عبر الرابط**", "أرسل التحدي واكتشف من يعرف مانشستر يونايتد أكثر"),
+                ("اختبر معلوماتك عن **الشياطين الحمر**", "الكويز الشامل عن الألقاب وأساطير الشياطين الحمر وتاريخهم"),
+                ("أسئلة عن **البطولات، الأساطير والكلاسيكيات**", "من أساطير الماضي إلى التشكيلة الحالية"),
+                ("تحدَّ صديقاً **عبر الرابط**", "أرسل التحدي واكتشف من يعرف الشياطين الحمر أكثر"),
                 ("نتيجتك فوراً، **جولة بعد جولة**", "النقاط ونسبة الإجابات الصحيحة والتطور في كل مباراة"),
                 ("من يعرف أكثر **يتصدر الترتيب**", "ترتيب فوري بينك وبين أصدقائك"),
                 ("أخطأت؟ الإجابة تأتيك **مشروحة**", "كل سؤال يوضح الإجابة الصحيحة وسببها"),
@@ -820,9 +820,9 @@ TENANT_CONFIGS = {
                 ("عد يومياً و**حافظ على سلسلتك**", "سلسلة يومية وترتيب وسجل مبارياتك")
             ],
             "zh": [
-                ("测试你对**曼联**的了解程度", "关于三冠王、传奇球星与红魔历史的终极问答"),
-                ("题目涵盖**冠军、传奇球星与经典对决**", "从弗格森时代、C罗到现今红魔阵容"),
-                ("**通过链接**挑战好友", "发送对局链接，看看谁更懂曼联"),
+                ("测试你对**红魔**的了解程度", "关于三冠王、传奇球星与红魔历史的终极问答"),
+                ("题目涵盖**冠军、传奇球星与经典对决**", "从传奇时代到现今红魔阵容"),
+                ("**通过链接**挑战好友", "发送对局链接，看看谁更懂红魔"),
                 ("成绩**即时呈现，一轮接一轮**", "每轮的得分、正确率与进步一目了然"),
                 ("登上**排行榜**榜首", "你与好友之间的实时排名"),
                 ("答错了？答案**附带解析**", "每道题都会显示正确答案及原因"),
@@ -830,9 +830,9 @@ TENANT_CONFIGS = {
                 ("每天回来，**保持连续答题**", "每日连续答题、排行榜与对局历史")
             ],
             "hi": [
-                ("**मैनचेस्टर यूनाइटेड** के अपने ज्ञान को परखें", "खिताबों, दिग्गजों और रेड डेविल्स के इतिहास पर अंतिम क्विज़"),
-                ("**खिताबों, दिग्गजों और प्रतिद्वंद्विता** पर प्रश्न", "क्रिस्टियानो रोनाल्डो से लेकर ब्रूनो फर्नांडीस और वर्तमान टीम तक"),
-                ("एक दोस्त को **लिंक द्वारा** चुनौती दें", "मैच भेजें और देखें कि मैनचेस्टर यूनाइटेड को कौन बेहतर जानता है"),
+                ("**रेड डेविल्स** के अपने ज्ञान को परखें", "खिताबों, दिग्गजों और रेड डेविल्स के इतिहास पर अंतिम क्विज़"),
+                ("**खिताबों, दिग्गजों और प्रतिद्वंद्विता** पर प्रश्न", "इतिहास के दिग्गजों से लेकर वर्तमान टीम तक"),
+                ("एक दोस्त को **लिंक द्वारा** चुनौती दें", "मैच भेजें और देखें कि रेड डेविल्स को कौन बेहतर जानता है"),
                 ("आपका स्कोर तुरंत, **राउंड दर राउंड**", "प्रत्येक राउंड में अंक, सटीकता और प्रगति"),
                 ("जो सबसे ज्यादा जानता है **शीर्ष पर रहता है**", "आपके और आपके दोस्तों के बीच रीयल-टाइम रैंकिंग"),
                 ("गलत उत्तर? उत्तर **स्पष्टीकरण के साथ** आता है", "प्रत्येक प्रश्न सही उत्तर और कारण दिखाता है"),
@@ -840,9 +840,9 @@ TENANT_CONFIGS = {
                 ("हर दिन वापस आएं और **अपनी लकीर बनाए रखें**", "दैनिक स्ट्रीक, रैंकिंग और मैचों का इतिहास")
             ],
             "ko": [
-                ("**맨체스터 유나이티드** 상식을 테스트해보세요", "우승 타이틀, 레전드, 붉은 악마 역사를 다룬 최고의 퀴즈"),
-                ("**우승, 레전드, 라이벌전**에 관한 문제", "크리스티아누 호날두부터 브루누 페르난드스와 현재 선수단까지"),
-                ("**링크로** 친구에게 도전하세요", "매치를 공유하고 맨유를 누가 더 잘 아는지 겨뤄보세요"),
+                ("**레드 데블스** 상식을 테스트해보세요", "우승 타이틀, 레전드, 붉은 악마 역사를 다룬 최고의 퀴즈"),
+                ("**우승, 레전드, 라이벌전**에 관한 문제", "역대 레전드부터 현재 선수단까지"),
+                ("**링크로** 친구에게 도전하세요", "매치를 공유하고 레드 데블스를 누가 더 잘 아는지 겨뤄보세요"),
                 ("**라운드마다 즉시** 확인하는 내 점수", "매 라운드 점수, 정답률, 실력 향상을 한눈에"),
                 ("가장 많이 맞힌 사람이 **1위 달성**", "친구들과 실시간으로 겨루는 랭킹"),
                 ("틀려도 괜찮아요, **정답 해설 제공**", "모든 문제의 정답과 상세한 이유를 확인"),
@@ -850,9 +850,9 @@ TENANT_CONFIGS = {
                 ("매일 도전하고 **연속 기록을 유지하세요**", "데일리 스트릭, 랭킹, 매치 기록까지")
             ],
             "ja": [
-                ("**マンチェスター・ユナイテッド**の知識を試そう", "タイトル、伝説の選手、赤い悪魔の歴史を網羅した決定版クイズ"),
-                ("**タイトル、伝説、ライバル対決**に挑む", "クリスティアーノ・ロナウドからブルーノ・フェルナンデス、現役スカッドまで"),
-                ("**リンクで**友達に対戦を申し込もう", "マッチを共有して、誰が一番マンUに詳しいか勝負"),
+                ("**レッド・デビルズ**の知識を試そう", "タイトル、伝説の選手、赤い悪魔の歴史を網羅した決定版クイズ"),
+                ("**タイトル、伝説、ライバル対決**に挑む", "歴代のレジェンドから現役スカッドまで"),
+                ("**リンクで**友達に対戦を申し込もう", "マッチを共有して、誰が一番レッド・デビルズに詳しいか勝負"),
                 ("**ラウンドごとに即時**スコアを表示", "各ラウンドの得点、正解率、上達をリアルタイムで確認"),
                 ("最高スコアで**ランキング1位**を目指せ", "友達とリアルタイムで競い合うランキング"),
                 ("間違えても安心、**解説付きで学べる**", "全問で正解と詳しい理由を表示"),
@@ -860,9 +860,9 @@ TENANT_CONFIGS = {
                 ("毎日挑戦して**デイリーストリークを維持しよう**", "デイリーストリーク、ランキング、対戦履歴を記録")
             ],
             "ur": [
-                ("**مانچسٹر یونائیٹڈ** کے اپنے علم کو پرکھیں", "ٹائٹلز، لیجنڈز اور ریڈ ڈیولز کی تاریخ پر حتمی کوئز"),
-                ("**ٹائٹلز، لیجنڈز اور روایتی حریفوں** پر سوالات", "کرسٹیانو رونالڈو سے لے کر برونو فرنانڈس اور موجودہ اسکواڈ تک"),
-                ("کسی دوست کو **لنک کے ذریعے** چیلنج کریں", "میچ شیئر کریں اور دیکھیں کہ مانچسٹر یونائیٹڈ کو کون زیادہ جانتا ہے"),
+                ("**ریڈ ڈیولز** کے اپنے علم کو پرکھیں", "ٹائٹلز، لیجنڈز اور ریڈ ڈیولز کی تاریخ پر حتمی کوئز"),
+                ("**ٹائٹلز، لیجنڈز اور روایتی حریفوں** پر سوالات", "ماضی کے لیجنڈز سے لے کر موجودہ اسکواڈ تک"),
+                ("کسی دوست کو **لنک کے ذریعے** چیلنج کریں", "میچ شیئر کریں اور دیکھیں کہ ریڈ ڈیولز کو کون زیادہ جانتا ہے"),
                 ("آپ کا اسکور فوری طور پر، **راؤنڈ در راؤنڈ**", "ہر راؤنڈ میں پوائنٹس، درستگی اور آپ کی پیش رفت"),
                 ("سب سے زیادہ جاننے والا **سب سے اوپر رہتا ہے**", "آپ اور آپ کے دوستوں کے درمیان ریئل ٹائم رینکنگ"),
                 ("غلط جواب؟ جواب **وضاحت کے ساتھ** آتا ہے", "ہر سوال درست جواب اور اس کی وجہ دکھاتا ہے"),
@@ -870,9 +870,9 @@ TENANT_CONFIGS = {
                 ("روزانہ واپس آئیں اور **اپنا تسلسل برقرار رکھیں**", "روزانہ کا تسلسل، رینکنگ اور میچوں کی ہسٹری")
             ],
             "ru": [
-                ("Проверьте знания о **«Манчестер Юнайтед»**", "Викторина об истории клуба, его титулах и легендах"),
-                ("Титулы, легенды и **матчи «Юнайтед»**", "От Джорджа Беста и Райана Гиггза до Криштиану Роналду"),
-                ("Бросьте вызов другу **по ссылке**", "Сравните, кто лучше знает «Манчестер Юнайтед»"),
+                ("Проверьте знания о **«Красных Дьяволах»**", "Викторина об истории клуба, его титулах и легендах"),
+                ("Титулы, легенды и **матчи клуба**", "От легенд прошлых лет до нынешнего состава"),
+                ("Бросьте вызов другу **по ссылке**", "Сравните, кто лучше знает «Красных Дьяволов»"),
                 ("Ваш результат сразу, **раунд за раундом**", "Очки, точность ответов и прогресс после каждого раунда"),
                 ("Поднимитесь на вершину **таблицы лидеров**", "Сравнивайте результаты с друзьями в реальном времени"),
                 ("Ошиблись? Ответ будет **с объяснением**", "В каждом вопросе указаны правильный ответ и объяснение"),

@@ -19,7 +19,7 @@ class ManchesterUnitedRussianSlidesTest(unittest.TestCase):
         self.assertTrue(locales["ru"]["hasSlides"])
         slides = engine.TENANT_CONFIGS["manchesterunited"]["slides_by_locale"]["ru"]
         self.assertEqual(len(slides), 8)
-        self.assertIn("Манчестер Юнайтед", " ".join(headline for headline, _ in slides))
+        self.assertIn("Красных Дьяволах", " ".join(headline for headline, _ in slides))
 
 
 if __name__ == "__main__":
