@@ -285,12 +285,12 @@ TENANT_CONFIGS = {
         }
     },
     "nba": {
-        "name": "NBA Quiz",
+        "name": "Hoops Legends",
         "colors": [(16, 30, 51), (31, 58, 95), (10, 20, 32)],
         "highlight_color": (255, 122, 26),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **de NBA**", "O quiz definitivo sobre jogadores, MVPs, draft e franquias da liga"),
+                ("Desafie seus conhecimentos **de basquete**", "O quiz definitivo sobre jogadores, MVPs, draft e franquias da liga"),
                 ("Perguntas sobre **estrelas, prêmios e draft**", "De Jordan e LeBron a Curry, Jokić e os maiores campeões"),
                 ("Desafie um amigo **por link**", "Envie a rodada e veja quem sabe mais de basquete"),
                 ("Seu placar na hora, **lance a lance**", "Pontuação, percentual de acerto e evolução a cada rodada"),
@@ -300,7 +300,7 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your basketball **IQ & knowledge**", "The ultimate trivia on players, MVPs, draft and NBA history"),
+                ("Test your basketball **IQ & knowledge**", "The ultimate trivia on players, MVPs, draft and league history"),
                 ("Questions on **superstars, arenas and draft**", "From Jordan and LeBron to Curry, Jokić and modern legends"),
                 ("Challenge a friend **by link**", "Send the match and see who knows hoops best"),
                 ("Your score, **instantly, shot by shot**", "Points, shooting accuracy and progress in every round"),
@@ -310,7 +310,7 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **de NBA**", "El quiz definitivo sobre jugadores, MVPs, draft y franquicias"),
+                ("Desafía tus conocimientos **de baloncesto**", "El quiz definitivo sobre jugadores, MVPs, draft y franquicias"),
                 ("Preguntas sobre **estrellas, pabellones y draft**", "De Jordan y LeBron a Curry, Jokić y los grandes campeones"),
                 ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de basquetbol"),
                 ("Tu marcador al instante, **jugada a jugada**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
@@ -389,14 +389,14 @@ TENANT_CONFIGS = {
         }
     },
     "flamengo": {
-        "name": "Quiz para Fãs do Fla",
+        "name": "Quiz para Fãs do Mengão",
         "colors": [(26, 0, 0), (122, 0, 0), (26, 26, 26)],
         "highlight_color": (255, 70, 70),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Flamengo**", "O quiz definitivo sobre títulos, ídolos e história rubro-negra"),
+                ("Desafie seus conhecimentos **do Mengão**", "O quiz definitivo sobre títulos, ídolos e história rubro-negra"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Zico a Arrascaeta e ao elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Flamengo"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Mengão"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -404,9 +404,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Flamengo** knowledge", "The ultimate quiz on titles, legends and Rubro-Negro history"),
+                ("Test your **Mengão** knowledge", "The ultimate quiz on titles, legends and Rubro-Negro history"),
                 ("Questions on **titles, legends and classics**", "From Zico to Arrascaeta and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Flamengo best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows Mengão best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -414,9 +414,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Flamengo**", "El quiz definitivo sobre títulos, ídolos e historia rubro-negra"),
+                ("Desafía tus conocimientos **del Mengão**", "El quiz definitivo sobre títulos, ídolos e historia rubro-negra"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Zico a Arrascaeta y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Flamengo"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Mengão"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -426,14 +426,14 @@ TENANT_CONFIGS = {
         }
     },
     "botafogo": {
-        "name": "Quiz para Fãs do Botafogo",
+        "name": "Quiz para Fãs do Glorioso",
         "colors": [(13, 11, 6), (30, 26, 16), (10, 10, 10)],
         "highlight_color": (232, 232, 232),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Botafogo**", "O quiz definitivo sobre títulos, ídolos e história alvinegra"),
+                ("Desafie seus conhecimentos **do Glorioso**", "O quiz definitivo sobre títulos, ídolos e história alvinegra"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Garrincha a Luiz Henrique e ao elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Botafogo"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Glorioso"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -441,9 +441,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Botafogo** knowledge", "The ultimate quiz on titles, legends and Alvinegra history"),
+                ("Test your **Glorioso** knowledge", "The ultimate quiz on titles, legends and Alvinegra history"),
                 ("Questions on **titles, legends and classics**", "From Garrincha to Luiz Henrique and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Botafogo best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows Glorioso best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -451,9 +451,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Botafogo**", "El quiz definitivo sobre títulos, ídolos e historia alvinegra"),
+                ("Desafía tus conocimientos **del Glorioso**", "El quiz definitivo sobre títulos, ídolos e historia alvinegra"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Garrincha a Luiz Henrique y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Botafogo"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Glorioso"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -461,9 +461,9 @@ TENANT_CONFIGS = {
                 ("Vuelve cada día y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "ar": [
-                ("اختبر معلوماتك عن **بوتافوغو**", "أفضل اختبار عن الألقاب والأساطير وتاريخ الفريق الأسود والأبيض"),
+                ("اختبر معلوماتك عن **الغلوريوسو**", "أفضل اختبار عن الألقاب والأساطير وتاريخ الفريق الأسود والأبيض"),
                 ("أسئلة عن **الألقاب والأساطير والكلاسيكيات**", "من غارينشا إلى لويز هنريكي والتشكيلة الحالية"),
-                ("تحدَّ صديقًا **عبر رابط**", "أرسل الجولة واكتشف من يعرف بوتافوغو أكثر"),
+                ("تحدَّ صديقًا **عبر رابط**", "أرسل الجولة واكتشف من يعرف الغلوريوسو أكثر"),
                 ("نتيجتك فورًا، **جولة بعد جولة**", "النقاط ونسبة الإجابات الصحيحة والتقدم في كل جولة"),
                 ("الأكثر معرفة **يتصدر الترتيب**", "ترتيب مباشر بينك وبين أصدقائك"),
                 ("أخطأت؟ الإجابة **مشروحة**", "كل سؤال يعرض الإجابة الصحيحة وسببها"),
@@ -471,9 +471,9 @@ TENANT_CONFIGS = {
                 ("عد كل يوم **وحافظ على تتابعك**", "تتابع يومي وترتيب وسجل لجولاتك")
             ],
             "fr": [
-                ("Défiez vos connaissances sur **Botafogo**", "Le quiz ultime sur les titres, les légendes et l'histoire alvinegra"),
+                ("Défiez vos connaissances sur **le Glorioso**", "Le quiz ultime sur les titres, les légendes et l'histoire alvinegra"),
                 ("Questions sur les **titres, légendes et classiques**", "De Garrincha à Luiz Henrique jusqu'à l'effectif actuel"),
-                ("Défiez un ami **par lien**", "Envoyez la partie et voyez qui connaît le mieux Botafogo"),
+                ("Défiez un ami **par lien**", "Envoyez la partie et voyez qui connaît le mieux le Glorioso"),
                 ("Votre score à l'instant, **match après match**", "Points, pourcentage de réussite et progression à chaque manche"),
                 ("Le plus fort **grimpe au sommet**", "Classement en temps réel entre vous et vos amis"),
                 ("Une erreur ? La réponse est **expliquée**", "Chaque question affiche la bonne réponse et pourquoi"),
@@ -483,14 +483,14 @@ TENANT_CONFIGS = {
         }
     },
     "fluminense": {
-        "name": "Quiz para Fãs do Fluminense",
+        "name": "Quiz para Fãs do Fluzão",
         "colors": [(13, 4, 5), (74, 14, 26), (10, 5, 5)],
         "highlight_color": (0, 168, 107),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Fluminense**", "O quiz definitivo sobre títulos, ídolos e história tricolor"),
+                ("Desafie seus conhecimentos **do Fluzão**", "O quiz definitivo sobre títulos, ídolos e história tricolor"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Castilho e Didi ao time campeão da Libertadores 2023"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Fluminense"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Fluzão"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -498,9 +498,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Fluminense** knowledge", "The ultimate trivia about titles, legends and Tricolor history"),
+                ("Test your **Fluzão** knowledge", "The ultimate trivia about titles, legends and Tricolor history"),
                 ("Questions on **titles, legends and derbies**", "From Castilho and Didi to the 2023 Libertadores champions"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Fluminense best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows Fluzão best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -508,9 +508,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Fluminense**", "El quiz definitivo sobre títulos, ídolos e historia tricolor"),
+                ("Desafía tus conocimientos **del Fluzão**", "El quiz definitivo sobre títulos, ídolos e historia tricolor"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Castilho y Didi al equipo campeón de la Libertadores 2023"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Fluminense"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Fluzão"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -520,14 +520,14 @@ TENANT_CONFIGS = {
         }
     },
     "vasco": {
-        "name": "Quiz para Fãs do Vasco",
+        "name": "Quiz para Fãs do Cruzmaltino",
         "colors": [(10, 10, 10), (26, 26, 26), (5, 5, 5)],
         "highlight_color": (224, 224, 224),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Vasco**", "O quiz definitivo sobre títulos, ídolos e história cruzmaltina"),
+                ("Desafie seus conhecimentos **do Cruzmaltino**", "O quiz definitivo sobre títulos, ídolos e história cruzmaltina"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Ademir de Menezes ao time campeão da Libertadores 1998"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Vasco"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Cruzmaltino"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -535,9 +535,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Vasco** knowledge", "The ultimate quiz on titles, legends and Vasco da Gama history"),
+                ("Test your **Cruzmaltino** knowledge", "The ultimate quiz on titles, legends and Vasco da Gama history"),
                 ("Questions on **titles, legends and rivalries**", "From Ademir de Menezes to the 1998 Libertadores champions"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Vasco best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows Cruzmaltino best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -545,9 +545,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Pon a prueba tu conocimiento **del Vasco**", "El quiz definitivo sobre títulos, ídolos e historia del Vasco da Gama"),
+                ("Pon a prueba tu conocimiento **del Cruzmaltino**", "El quiz definitivo sobre títulos, ídolos e historia del Vasco da Gama"),
                 ("Preguntas sobre **títulos, ídolos y rivalidades**", "De Ademir de Menezes al campeón de la Libertadores de 1998"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Vasco"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Cruzmaltino"),
                 ("Tu puntaje al instante, **partida a partida**", "Puntos, precisión y progreso en cada ronda"),
                 ("El que sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -887,9 +887,9 @@ TENANT_CONFIGS = {
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Manchester City**", "O quiz definitivo sobre a Tríplice Coroa, ídolos e história dos Cityzens"),
+                ("Desafie seus conhecimentos **dos Cityzens**", "O quiz definitivo sobre a Tríplice Coroa, ídolos e história do clube"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Agüero e De Bruyne a Haaland e o elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Manchester City"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais dos Cityzens"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -897,9 +897,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Manchester City** knowledge", "The ultimate quiz on the Treble, legends and Cityzens history"),
+                ("Test your **Cityzens** knowledge", "The ultimate quiz on the Treble, legends and club history"),
                 ("Questions on **titles, legends and rivalries**", "From Agüero and De Bruyne to Haaland and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Manchester City best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows the Cityzens best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -907,9 +907,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Manchester City**", "El quiz definitivo sobre el Triplete, leyendas e historia de los Cityzens"),
+                ("Desafía tus conocimientos **de los Cityzens**", "El quiz definitivo sobre el Triplete, leyendas e historia del club"),
                 ("Preguntas sobre **títulos, ídolos y rivalidades**", "De Agüero y De Bruyne a Haaland y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Manchester City"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de los Cityzens"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La resposta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -917,9 +917,9 @@ TENANT_CONFIGS = {
                 ("Vuelve cada día y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "no": [
-                ("Test kunnskapen din **om Manchester City**", "Den ultimate quizen om The Treble, legender og Cityzens-historie"),
+                ("Test kunnskapen din **om Cityzens**", "Den ultimate quizen om The Treble, legender og klubbens historie"),
                 ("Spørsmål om **titler, legender og rivaler**", "Fra Agüero og De Bruyne til Haaland og dagens tropp"),
-                ("Utfordre en venn **med lenke**", "Del kampen og se hvem som kan mest om Manchester City"),
+                ("Utfordre en venn **med lenke**", "Del kampen og se hvem som kan mest om Cityzens"),
                 ("Poengsummen din, **runde for runde**", "Poeng, treffsikkerhet og fremgang i hver omgang"),
                 ("Den beste **når toppen**", "Direkteleaderboard mellom deg og vennene dine"),
                 ("Svarte du feil? Svaret blir **forklart**", "Hvert spørsmål viser det rette svaret og hvorfor"),
@@ -927,9 +927,9 @@ TENANT_CONFIGS = {
                 ("Kom tilbake daglig og **hold rekken i gang**", "Daglig streak, rangering og kamphistorikk")
             ],
             "ar": [
-                ("اختبر معلوماتك **عن مانشستر سيتي**", "الكويز الشامل عن الثلاثية التاريخية، الأساطير وتاريخ السيتيزنز"),
+                ("اختبر معلوماتك **عن السيتيزنز**", "الكويز الشامل عن الثلاثية التاريخية، الأساطير وتاريخ النادي"),
                 ("أسئلة عن **الألقاب، النجوم والكلاسيكيات**", "من أغويرو ودي بروين إلى هالاند والتشكيلة الحالية"),
-                ("تحدَّ صديقك **عبر الرابط**", "أرسل المواجهة واكتشف من يعرف مانشستر سيتي أكثر"),
+                ("تحدَّ صديقك **عبر الرابط**", "أرسل المواجهة واكتشف من يعرف السيتيزنز أكثر"),
                 ("نتيجتك فوراً، **جولة بجولة**", "النقاط، نسبة الدقة وتطور مستواك في كل مباراة"),
                 ("الأكثر معرفة **في الصدارة**", "ترتيب فوري بينك وبين أصدقائك"),
                 ("أخطأت؟ الإجابة تأتي **مع الشرح**", "كل سؤال يعرض الإجابة الصحيحة مع بيان السبب"),
@@ -937,9 +937,9 @@ TENANT_CONFIGS = {
                 ("عد يومياً وحافظ على **سلسلة أيامك**", "سلسلة متواصلة، ترتيب وسجل مواجهاتك")
             ],
             "zh": [
-                ("测试你对**曼城**的了解程度", "关于三冠王、传奇球星与蓝月亮历史的终极问答"),
+                ("测试你对**蓝月亮**的了解程度", "关于三冠王、传奇球星与俱乐部历史的终极问答"),
                 ("题目涵盖**冠军、传奇球星与经典对决**", "从阿圭罗、德布劳内到哈兰德与现今阵容"),
-                ("**通过链接**挑战好友", "发送对局链接，看看谁更懂曼城"),
+                ("**通过链接**挑战好友", "发送对局链接，看看谁更懂蓝月亮"),
                 ("成绩**即时呈现，一轮接一轮**", "每轮的得分、正确率与进步一目了然"),
                 ("登上**排行榜**榜首", "你与好友之间的实时排名"),
                 ("答错了？答案**附带解析**", "每道题都会显示正确答案及原因"),
@@ -947,9 +947,9 @@ TENANT_CONFIGS = {
                 ("每天回来，**保持连续答题**", "每日连续答题、排行榜与对局历史")
             ],
             "hi": [
-                ("**मैनचेस्टर सिटी** के अपने ज्ञान को परखें", "ट्रेबल, दिग्गजों और सिटीज़न्स के इतिहास पर अंतिम क्विज़"),
+                ("**सिटीज़न्स** के अपने ज्ञान को परखें", "ट्रेबल, दिग्गजों और क्लब के इतिहास पर अंतिम क्विज़"),
                 ("**खिताबों, दिग्गजों और प्रतिद्वंद्विता** पर प्रश्न", "एगुएरो और डी ब्रौने से लेकर हालैंड और वर्तमान टीम तक"),
-                ("एक दोस्त को **लिंक द्वारा** चुनौती दें", "मैच भेजें और देखें कि मैनचेस्टर सिटी को कौन बेहतर जानता है"),
+                ("एक दोस्त को **लिंक द्वारा** चुनौती दें", "मैच भेजें और देखें कि सिटीज़न्स को कौन बेहतर जानता है"),
                 ("आपका स्कोर तुरंत, **राउंड दर राउंड**", "प्रत्येक राउंड में अंक, सटीकता और प्रगति"),
                 ("जो सबसे ज्यादा जानता है **शीर्ष पर रहता है**", "आपके और आपके दोस्तों के बीच रीयल-टाइम रैंकिंग"),
                 ("गलत उत्तर? उत्तर **स्पष्टीकरण के साथ** आता है", "प्रत्येक प्रश्न सही उत्तर और कारण दिखाता है"),
@@ -957,9 +957,9 @@ TENANT_CONFIGS = {
                 ("हर दिन वापस आएं और **अपनी लकीर बनाए रखें**", "दैनिक स्ट्रीक, रैंकिंग और मैचों का इतिहास")
             ],
             "bn": [
-                ("**ম্যানচেস্টার সিটি** সম্পর্কে আপনার জ্ঞান যাচাই করুন", "ট্রেবল, কিংবদন্তি এবং সিটিজেন্সদের ইতিহাস নিয়ে সেরা কুইজ"),
+                ("**সিটিজেন্স** সম্পর্কে আপনার জ্ঞান যাচাই করুন", "ট্রেবল, কিংবদন্তি এবং ক্লাবের ইতিহাস নিয়ে সেরা কুইজ"),
                 ("**শিরোপা, কিংবদন্তি এবং প্রতিদ্বন্দ্বিতা** নিয়ে প্রশ্ন", "আগুয়েরো ও ডি ব্রুইনা থেকে হালান্ড ও বর্তমান দল পর্যন্ত"),
-                ("**লিংকের মাধ্যমে** বন্ধুকে চ্যালেঞ্জ করুন", "ম্যাচ পাঠান এবং দেখুন কে ম্যানচেস্টার সিটি সম্পর্কে বেশি জানে"),
+                ("**লিংকের মাধ্যমে** বন্ধুকে চ্যালেঞ্জ করুন", "ম্যাচ পাঠান এবং দেখুন কে সিটিজেন্স সম্পর্কে বেশি জানে"),
                 ("আপনার স্কোর তাৎক্ষণিকভাবে, **রাউন্ড অনুযায়ী**", "প্রতিটি রাউন্ডে পয়েন্ট, নির্ভুলতা এবং অগ্রগতি"),
                 ("যে বেশি জানে সে **শীর্ষে থাকে**", "আপনার ও বন্ধুদের মধ্যে রিয়েল-টাইম র‍্যাঙ্কিং"),
                 ("ভুল উত্তর দিলেন? উত্তর **ব্যাখ্যাসহ** আসে", "প্রতিটি প্রশ্নে সঠিক উত্তর ও কারণ দেখানো হয়"),
@@ -967,7 +967,7 @@ TENANT_CONFIGS = {
                 ("প্রতিদিন ফিরে আসুন এবং **আপনার স্ট্রিক বজায় রাখুন**", "দৈনিক স্ট্রিক, র‍্যাঙ্কিং এবং ম্যাচ ইতিহাস")
             ],
             "ru": [
-                ("Проверьте знания о клубе **«Манчестер Сити»**", "Викторина об истории клуба, его титулах и легендах"),
+                ("Проверьте знания о **«Горожанах»**", "Викторина об истории клуба, его титулах и легендах"),
                 ("Легенды, трофеи и **великие матчи**", "Вопросы об истории клуба и его нынешнем составе"),
                 ("Сразитесь с другом **по ссылке**", "Отправьте приглашение и узнайте, кто лучше знает клуб"),
                 ("Ваш результат сразу, **раунд за раундом**", "Очки, точность ответов и прогресс после каждого раунда"),
@@ -979,14 +979,14 @@ TENANT_CONFIGS = {
         }
     },
     "juventus": {
-        "name": "Quiz para Fãs da Juventus",
+        "name": "Bianconeri: Quiz de Futebol",
         "colors": [(17, 17, 17), (35, 35, 35), (10, 10, 10)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **da Juventus**", "O quiz definitivo sobre Scudetti, ídolos e história da Vecchia Signora"),
+                ("Desafie seus conhecimentos **bianconeri**", "O quiz definitivo sobre Scudetti, ídolos e história em Turim"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Del Piero e Buffon a Cristiano Ronaldo e Dybala"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais da Juventus"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de Turim"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -994,9 +994,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "it": [
-                ("Metti alla prova le tue conoscenze **sulla Juventus**", "Il quiz definitivo su Scudetti, idoli e storia della Vecchia Signora"),
+                ("Metti alla prova le tue conoscenze **bianconere**", "Il quiz definitivo su Scudetti, idoli e storia a Torino"),
                 ("Domande su **titoli, idoli e derby**", "Da Del Piero e Buffon a Cristiano Ronaldo e Dybala"),
-                ("Sfida un amico **con un link**", "Invia la partita e scopri chi ne sa di più sulla Juventus"),
+                ("Sfida un amico **con un link**", "Invia la partita e scopri chi ne sa di più sui bianconeri"),
                 ("Il tuo punteggio subito, **round dopo round**", "Punteggio, percentuale di risposte corrette ed evoluzione a ogni partita"),
                 ("Chi ne sa di più **resta in cima**", "Classifica in tempo reale tra te e i tuoi amici"),
                 ("Hai sbagliato? La risposta arriva **spiegata**", "Ogni domanda mostra quella giusta e il motivo"),
@@ -1004,9 +1004,9 @@ TENANT_CONFIGS = {
                 ("Torna ogni giorno e **mantieni la serie**", "Serie giornaliera, classifica e cronologia delle tue partite")
             ],
             "en": [
-                ("Test your **Juventus** knowledge", "The ultimate quiz on Scudetti, legends and Vecchia Signora history"),
+                ("Test your **Bianconeri** knowledge", "The ultimate quiz on Scudetti, legends and Turin football history"),
                 ("Questions on **titles, legends and derbies**", "From Del Piero and Buffon to Cristiano Ronaldo and Dybala"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Juventus best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows the Bianconeri best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -1014,9 +1014,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **de la Juventus**", "El quiz definitivo sobre Scudetti, ídolos e historia de la Vecchia Signora"),
+                ("Desafía tus conocimientos **bianconeri**", "El quiz definitivo sobre Scudetti, ídolos e historia en Turín"),
                 ("Preguntas sobre **títulos, ídolos y derbis**", "De Del Piero y Buffon a Cristiano Ronaldo y Dybala"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de la Juventus"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de los bianconeri"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -1024,9 +1024,9 @@ TENANT_CONFIGS = {
                 ("Vuelve cada día y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "fr": [
-                ("Défiez vos connaissances sur la **Juventus**", "Le quiz ultime sur les Scudetti, les légendes et l'histoire bianconera"),
+                ("Défiez vos connaissances sur les **Bianconeri**", "Le quiz ultime sur les Scudetti, les légendes et l'histoire à Turin"),
                 ("Questions sur les **titres, légendes et derbys**", "De Del Piero et Buffon à Cristiano Ronaldo et Dybala"),
-                ("Défiez un ami **par lien**", "Envoyez la partie et voyez qui connaît le mieux la Juventus"),
+                ("Défiez un ami **par lien**", "Envoyez la partie et voyez qui connaît le mieux les bianconeri"),
                 ("Votre score à l'instant, **match après match**", "Points, pourcentage de réussite et progression à chaque manche"),
                 ("Le plus fort **grimpe au sommet**", "Classement en temps réel entre vous et vos amis"),
                 ("Une erreur ? La réponse est **expliquée**", "Chaque question affiche la bonne réponse et pourquoi"),
@@ -1034,9 +1034,9 @@ TENANT_CONFIGS = {
                 ("Revenez chaque jour et **gardez votre série**", "Série quotidienne, classement et historique de vos manches")
             ],
             "ar": [
-                ("اختبر معلوماتك عن **يوفنتوس**", "الكويز الشامل عن ألقاب سكوديتو، الأساطير وتاريخ السيدة العجوز"),
+                ("اختبر معلوماتك عن **البيانكونيري**", "الكويز الشامل عن ألقاب سكوديتو، الأساطير وتاريخ تورينو"),
                 ("أسئلة عن **البطولات، الأساطير والديربي**", "من ديل بييرو وبوفون إلى كريستيانو رونالدو وديبالا"),
-                ("تحدَّ صديقاً **عبر الرابط**", "أرسل التحدي واكتشف من يعرف يوفنتوس أكثر"),
+                ("تحدَّ صديقاً **عبر الرابط**", "أرسل التحدي واكتشف من يعرف البيانكونيري أكثر"),
                 ("نتيجتك فوراً، **جولة بعد جولة**", "النقاط ونسبة الإجابات الصحيحة والتطور في كل مباراة"),
                 ("من يعرف أكثر **يتصدر الترتيب**", "ترتيب فوري بينك وبين أصدقائك"),
                 ("أخطأت؟ الإجابة تأتيك **مشروحة**", "كل سؤال يوضح الإجابة الصحيحة وسببها"),
@@ -1044,7 +1044,7 @@ TENANT_CONFIGS = {
                 ("عد يومياً و**حافظ على سلسلتك**", "سلسلة يومية وترتيب وسجل مبارياتك")
             ],
             "ru": [
-                ("Проверьте знания о клубе **«Ювентус»**", "Викторина об истории клуба, его титулах и легендах"),
+                ("Проверьте знания о клубе **Турина**", "Викторина об истории клуба, его титулах и легендах"),
                 ("Легенды, трофеи и **великие матчи**", "Вопросы об истории клуба и его нынешнем составе"),
                 ("Сразитесь с другом **по ссылке**", "Отправьте приглашение и узнайте, кто лучше знает клуб"),
                 ("Ваш результат сразу, **раунд за раундом**", "Очки, точность ответов и прогресс после каждого раунда"),
@@ -1056,14 +1056,14 @@ TENANT_CONFIGS = {
         }
     },
     "corinthians": {
-        "name": "Quiz para Fãs do Corinthians",
+        "name": "Quiz para Fãs do Timão",
         "colors": [(17, 17, 17), (35, 35, 35), (10, 10, 10)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Corinthians**", "O quiz definitivo sobre a história alvinegra, mundiais e títulos"),
+                ("Desafie seus conhecimentos **do Timão**", "O quiz definitivo sobre a história alvinegra, mundiais e títulos"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Sócrates e Rivellino a Cássio e o elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Corinthians"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Timão"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -1071,9 +1071,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Corinthians** knowledge", "The ultimate trivia about the 2 World Titles, undefeated Libertadores and idols"),
+                ("Test your **Timão** knowledge", "The ultimate trivia about the 2 World Titles, undefeated Libertadores and idols"),
                 ("Questions on **titles, legends and derbies**", "From Sócrates and Rivellino to Cássio and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Corinthians best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows Timão best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -1081,9 +1081,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Corinthians**", "El quiz definitivo sobre el Bicampeonato Mundial, Libertadores e ídolos de Corinthians"),
+                ("Desafía tus conocimientos **del Timão**", "El quiz definitivo sobre el Bicampeonato Mundial, Libertadores e ídolos de Corinthians"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Sócrates y Rivellino a Cássio y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Corinthians"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Timão"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -1091,9 +1091,9 @@ TENANT_CONFIGS = {
                 ("Vuelve cada día y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "nl": [
-                ("Test je kennis over **Corinthians**", "De ultieme quiz over de 2 wereldtitels, ongeslagen Libertadores en idolen"),
+                ("Test je kennis over **het Timão**", "De ultieme quiz over de 2 wereldtitels, ongeslagen Libertadores en idolen"),
                 ("Vragen over **titels, legendes en derby's**", "Van Sócrates en Rivellino tot Cássio en het huidige elftal"),
-                ("Daag een vriend uit **via link**", "Stuur de wedstrijd en ontdek wie Corinthians het beste kent"),
+                ("Daag een vriend uit **via link**", "Stuur de wedstrijd en ontdek wie het Timão het beste kent"),
                 ("Je score **direct, wedstrijd na wedstrijd**", "Punten, nauwkeurigheid en voortgang in elke ronde"),
                 ("Klim naar **de top van het klassement**", "Real-time ranglijst tussen jou en je vrienden"),
                 ("Fout? Het antwoord wordt **uitgelegd**", "Elke vraag toont het juiste antwoord en waarom"),
@@ -1103,14 +1103,14 @@ TENANT_CONFIGS = {
         }
     },
     "palmeiras": {
-        "name": "Quiz para Fãs do Palmeiras",
+        "name": "Quiz para Fãs do Verdão",
         "colors": [(0, 71, 36), (0, 100, 55), (0, 36, 18)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Palmeiras**", "O quiz definitivo sobre a história alviverde, títulos e ídolos"),
+                ("Desafie seus conhecimentos **do Verdão**", "O quiz definitivo sobre a história alviverde, títulos e ídolos"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Ademir da Guia a Dudu e o elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Palmeiras"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Verdão"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -1118,9 +1118,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Palmeiras** knowledge", "The ultimate quiz about titles, Copa Libertadores and Verdão legends"),
+                ("Test your **Verdão** knowledge", "The ultimate quiz about titles, Copa Libertadores and Verdão legends"),
                 ("Questions on **titles, legends and derbies**", "From Ademir da Guia to Dudu and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Palmeiras best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows Verdão best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -1128,9 +1128,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Palmeiras**", "El quiz definitivo sobre títulos, Copa Libertadores e ídolos de Palmeiras"),
+                ("Desafía tus conocimientos **del Verdão**", "El quiz definitivo sobre títulos, Copa Libertadores e ídolos de Palmeiras"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Ademir da Guia a Dudu y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Palmeiras"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Verdão"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -1140,14 +1140,14 @@ TENANT_CONFIGS = {
         }
     },
     "benfica": {
-        "name": "Benfica: Quiz e Perguntas",
+        "name": "Quiz para Fãs das Águias",
         "colors": [(51, 0, 4), (227, 6, 19), (20, 0, 2)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("O quiz do **Benfica**", "Perguntas sobre a história do clube, os títulos e os ídolos"),
+                ("O quiz de futebol **das Águias**", "Perguntas sobre a história do clube, os títulos e os grandes ídolos"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "Do Estádio da Luz aos grandes jogos europeus"),
-                ("Desafio entre amigos **por link**", "Enviar a partida e ver quem sabe mais do Benfica"),
+                ("Desafio entre amigos **por link**", "Enviar a partida e ver quem sabe mais das Águias"),
                 ("Resultado na hora, **partida a partida**", "Pontuação, taxa de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre os amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada pergunta mostra a certa e o porquê"),
@@ -1157,14 +1157,14 @@ TENANT_CONFIGS = {
         }
     },
     "porto": {
-        "name": "FC Porto: Quiz e Perguntas",
+        "name": "Quiz para Fãs dos Dragões",
         "colors": [(0, 18, 51), (0, 51, 153), (0, 5, 20)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("O quiz do **FC Porto**", "Perguntas sobre a história do clube, os títulos e os ídolos"),
+                ("O quiz de futebol **dos Dragões**", "Perguntas sobre a história do clube, os títulos e os grandes ídolos"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "Do Estádio do Dragão aos grandes jogos europeus"),
-                ("Desafio entre amigos **por link**", "Enviar a partida e ver quem sabe mais do FC Porto"),
+                ("Desafio entre amigos **por link**", "Enviar a partida e ver quem sabe mais dos Dragões"),
                 ("Resultado na hora, **partida a partida**", "Pontuação, taxa de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre os amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada pergunta mostra a certa e o porquê"),
@@ -1174,14 +1174,14 @@ TENANT_CONFIGS = {
         }
     },
     "besiktas": {
-        "name": "Beşiktaş Quiz: Futbol Testi",
+        "name": "Quiz para Fãs do Kara Kartallar",
         "colors": [(26, 26, 26), (90, 90, 90), (5, 5, 5)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "tr": [
-                ("**Beşiktaş** bilgini test et", "Kulüp tarihi, kupalar ve derbiler üzerine bilgi yarışması"),
+                ("**Kara Kartallar** bilgini test et", "Kulüp tarihi, kupalar ve derbiler üzerine bilgi yarışması"),
                 ("**Tarih, derbiler ve Çarşı** üzerine sorular", "Kuruluştan stadyumlara, Avrupa kupalarından Süper Lig'e"),
-                ("Bir arkadaşını **linkle** meydan oku", "Turu gönder, Beşiktaş'ı kim daha iyi biliyor gör"),
+                ("Bir arkadaşını **linkle** meydan oku", "Turu gönder, Kara Kartallar'ı kim daha iyi biliyor gör"),
                 ("Skorun anında, **tur be tur**", "Puan, doğru cevap yüzdesi ve her turdaki gelişimin"),
                 ("Daha çok bilen **zirveye çıkar**", "Sen ve arkadaşların arasında gerçek zamanlı sıralama"),
                 ("Yanlış mı bildin? Cevap **açıklamalı gelir**", "Her soru doğru cevabı ve nedenini gösterir"),
@@ -1189,9 +1189,9 @@ TENANT_CONFIGS = {
                 ("Her gün geri gel, **serini koru**", "Günlük seri, sıralama ve tur geçmişin")
             ],
             "pt": [
-                ("O quiz do **Besiktas**", "Perguntas sobre a história do clube, os títulos e os clássicos"),
+                ("O quiz de futebol **do Kara Kartallar**", "Perguntas sobre a história do clube, os títulos e os clássicos"),
                 ("Perguntas sobre **história, clássicos e a Çarşı**", "Da fundação aos estádios e às campanhas europeias"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Besiktas"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Kara Kartallar"),
                 ("Resultado na hora, **rodada a rodada**", "Pontuação, taxa de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada pergunta mostra a certa e o porquê"),
@@ -1199,7 +1199,7 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Sequência diária, ranking e histórico das suas rodadas")
             ],
             "ru": [
-                ("Проверьте знания о клубе **«Бешикташ»**", "Викторина об истории клуба, его титулах и легендах"),
+                ("Проверьте знания о клубе **Черные орлы**", "Викторина об истории клуба, его титулах и легендах"),
                 ("Легенды, трофеи и **великие матчи**", "Вопросы об истории клуба и его нынешнем составе"),
                 ("Сразитесь с другом **по ссылке**", "Отправьте приглашение и узнайте, кто лучше знает клуб"),
                 ("Ваш результат сразу, **раунд за раундом**", "Очки, точность ответов и прогресс после каждого раунда"),
@@ -1211,14 +1211,14 @@ TENANT_CONFIGS = {
         }
     },
     "fenerbahce": {
-        "name": "Fenerbahçe Quiz: Futbol Testi",
+        "name": "Quiz para Fãs dos Kanaryalar",
         "colors": [(0, 20, 50), (0, 45, 114), (0, 8, 24)],
         "highlight_color": (255, 237, 0),
         "slides_by_locale": {
             "tr": [
-                ("**Fenerbahçe** bilgini test et", "Kulüp tarihi, kupalar ve derbiler üzerine bilgi yarışması"),
+                ("**Kanaryalar** bilgini test et", "Kulüp tarihi, kupalar ve derbiler üzerine bilgi yarışması"),
                 ("**Tarih, derbiler ve stadyum** üzerine sorular", "Kuruluştan Şükrü Saracoğlu'na, kupalardan Süper Lig'e"),
-                ("Bir arkadaşını **linkle** meydan oku", "Turu gönder, Fenerbahçe'yi kim daha iyi biliyor gör"),
+                ("Bir arkadaşını **linkle** meydan oku", "Turu gönder, Kanaryalar'ı kim daha iyi biliyor gör"),
                 ("Skorun anında, **tur be tur**", "Puan, doğru cevap yüzdesi ve her turdaki gelişimin"),
                 ("Daha çok bilen **zirveye çıkar**", "Sen ve arkadaşların arasında gerçek zamanlı sıralama"),
                 ("Yanlış mı bildin? Cevap **açıklamalı gelir**", "Her soru doğru cevabı ve nedenini gösterir"),
@@ -1226,9 +1226,9 @@ TENANT_CONFIGS = {
                 ("Her gün geri gel, **serini koru**", "Günlük seri, sıralama ve tur geçmişin")
             ],
             "pt": [
-                ("O quiz do **Fenerbahçe**", "Perguntas sobre a história do clube, os títulos e os clássicos"),
+                ("O quiz de futebol **dos Kanaryalar**", "Perguntas sobre a história do clube, os títulos e os clássicos"),
                 ("Perguntas sobre **história, clássicos e o estádio**", "Da fundação ao Şükrü Saracoğlu, dos títulos à Süper Lig"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Fenerbahçe"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais dos Kanaryalar"),
                 ("Resultado na hora, **rodada a rodada**", "Pontuação, taxa de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada pergunta mostra a certa e o porquê"),
@@ -1236,7 +1236,7 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Sequência diária, ranking e histórico das suas rodadas")
             ],
             "ru": [
-                ("Проверьте знания о клубе **«Фенербахче»**", "Викторина об истории клуба, его титулах и легендах"),
+                ("Проверьте знания о клубе **Канарейки**", "Викторина об истории клуба, его титулах и легендах"),
                 ("Легенды, трофеи и **великие матчи**", "Вопросы об истории клуба и его нынешнем составе"),
                 ("Сразитесь с другом **по ссылке**", "Отправьте приглашение и узнайте, кто лучше знает клуб"),
                 ("Ваш результат сразу, **раунд за раундом**", "Очки, точность ответов и прогресс после каждого раунда"),
@@ -1248,14 +1248,14 @@ TENANT_CONFIGS = {
         }
     },
     "sporting": {
-        "name": "Sporting CP: Quiz e Perguntas",
+        "name": "Quiz para Fãs dos Leões",
         "colors": [(0, 26, 0), (0, 102, 0), (0, 13, 0)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("O quiz do **Sporting CP**", "Perguntas sobre a história leonina, os títulos e os ídolos"),
+                ("O quiz de futebol **dos Leões**", "Perguntas sobre a história leonina, os títulos e os grandes ídolos"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Alvalade à Academia, um clube cheio de histórias"),
-                ("Desafio entre amigos **por link**", "Enviar a partida e ver quem sabe mais do Sporting"),
+                ("Desafio entre amigos **por link**", "Enviar a partida e ver quem sabe mais dos Leões"),
                 ("Resultado na hora, **partida a partida**", "Pontuação, taxa de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre os amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada pergunta mostra a certa e o porquê"),
@@ -1265,14 +1265,14 @@ TENANT_CONFIGS = {
         }
     },
     "saopaulo": {
-        "name": "Quiz para Fãs do São Paulo",
+        "name": "Quiz para Fãs do Tricolor",
         "colors": [(30, 20, 22), (65, 10, 18), (18, 18, 18)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do São Paulo**", "O quiz definitivo sobre os Mundiais, Libertadores e ídolos do São Paulo"),
+                ("Desafie seus conhecimentos **do Tricolor**", "O quiz definitivo sobre os Mundiais, Libertadores e ídolos do São Paulo"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Serginho Chulapa a Lucas Moura e o elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do São Paulo"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Tricolor"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -1280,9 +1280,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **São Paulo FC** knowledge", "The ultimate trivia about the 3 World Titles, Libertadores and Tricolor idols"),
+                ("Test your **Tricolor** knowledge", "The ultimate trivia about the 3 World Titles, Libertadores and Tricolor idols"),
                 ("Questions on **titles, legends and derbies**", "From Serginho Chulapa to Lucas Moura and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows São Paulo best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows Tricolor best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -1290,9 +1290,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del São Paulo**", "El quiz definitivo sobre los 3 Mundiales, Libertadores e ídolos de São Paulo"),
+                ("Desafía tus conocimientos **del Tricolor**", "El quiz definitivo sobre los 3 Mundiales, Libertadores e ídolos de São Paulo"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Serginho Chulapa a Lucas Moura y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del São Paulo"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Tricolor"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -1302,14 +1302,14 @@ TENANT_CONFIGS = {
         }
     },
     "santos": {
-        "name": "Quiz para Fãs do Santos",
+        "name": "Quiz para Fãs do Peixe",
         "colors": [(20, 20, 20), (40, 40, 40), (10, 10, 10)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Santos**", "O quiz definitivo sobre a Era Pelé, Libertadores e Meninos da Vila"),
+                ("Desafie seus conhecimentos **do Peixe**", "O quiz definitivo sobre a Era Pelé, Libertadores e Meninos da Vila"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Pelé e Pepe a Neymar e o elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Santos"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Peixe"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -1317,9 +1317,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Santos FC** knowledge", "The ultimate quiz about Pelé, Intercontinental Cups and Meninos da Vila"),
+                ("Test your **Peixe** knowledge", "The ultimate quiz about Pelé, Intercontinental Cups and Meninos da Vila"),
                 ("Questions on **titles, legends and derbies**", "From Pelé and Pepe to Neymar and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Santos best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows Peixe best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -1327,9 +1327,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Santos**", "El quiz definitivo sobre la Era Pelé, Libertadores y Meninos da Vila"),
+                ("Desafía tus conocimientos **del Peixe**", "El quiz definitivo sobre la Era Pelé, Libertadores y Meninos da Vila"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Pelé y Pepe a Neymar y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Santos"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Peixe"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -1339,14 +1339,14 @@ TENANT_CONFIGS = {
         }
     },
     "gremio": {
-        "name": "Quiz para Fãs do Grêmio",
+        "name": "Quiz para Fãs do Imortal",
         "colors": [(13, 128, 191), (10, 80, 130), (10, 15, 25)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Grêmio**", "O quiz definitivo sobre a história tricolor, Libertadores e títulos"),
+                ("Desafie seus conhecimentos **do Imortal**", "O quiz definitivo sobre a história tricolor, Libertadores e títulos"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Renato Gaúcho a Ronaldinho Gaúcho e o elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Grêmio"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de futebol"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -1354,9 +1354,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Grêmio** knowledge", "The ultimate trivia about the 1983 World Title, 3 Libertadores and Tricolor idols"),
+                ("Test your **Imortal** knowledge", "The ultimate trivia about the 1983 World Title, 3 Libertadores and Tricolor idols"),
                 ("Questions on **titles, legends and derbies**", "From Renato Gaúcho to Ronaldinho Gaúcho and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Grêmio best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows more"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -1364,9 +1364,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Grêmio**", "El quiz definitivo sobre el Mundial 1983, 3 Libertadores e ídolos de Grêmio"),
+                ("Desafía tus conocimientos **del Imortal**", "El quiz definitivo sobre el Mundial 1983, 3 Libertadores e ídolos tricolores"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Renato Gaúcho a Ronaldinho Gaúcho y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Grêmio"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -1374,9 +1374,9 @@ TENANT_CONFIGS = {
                 ("Vuelve cada día y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "da": [
-                ("Test din viden om **Grêmio**", "Den ultimative quiz om VM-titlen 1983, 3 Libertadores og Tricolor-legender"),
+                ("Test din viden om **Imortal**", "Den ultimative quiz om VM-titlen 1983, 3 Libertadores og Tricolor-legender"),
                 ("Spørgsmål om **titler, legender og derbyer**", "Fra Renato Gaúcho til Ronaldinho Gaúcho og det nuværende hold"),
-                ("Udfordr en ven **via link**", "Send kampen og se, hvem der kender Grêmio bedst"),
+                ("Udfordr en ven **via link**", "Send kampen og se, hvem der ved mest"),
                 ("Din score **med det samme, kamp efter kamp**", "Point, nøjagtighed og fremskridt i hver runde"),
                 ("Klatr til **toppen af ranglisten**", "Realtidsrangering mellem dig og dine venner"),
                 ("Forkert? Svaret kommer **forklaret**", "Hvert spørgsmål viser det rigtige svar og hvorfor"),
@@ -1386,14 +1386,14 @@ TENANT_CONFIGS = {
         }
     },
     "internacional": {
-        "name": "Quiz para Fãs do Internacional",
+        "name": "Quiz para Fãs do Colorado",
         "colors": [(227, 6, 19), (160, 4, 14), (25, 10, 10)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Internacional**", "O quiz definitivo sobre o Mundial, Libertadores e ídolos do Inter"),
+                ("Desafie seus conhecimentos **do Colorado**", "O quiz definitivo sobre o Mundial, Libertadores e ídolos alvirrubros"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Falcão a D'Alessandro e o elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Internacional"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de futebol"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -1401,9 +1401,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Internacional** knowledge", "The ultimate trivia about the 2006 World Title, 2 Libertadores and Colorado idols"),
+                ("Test your **Colorado** knowledge", "The ultimate trivia about the 2006 World Title, 2 Libertadores and club idols"),
                 ("Questions on **titles, legends and derbies**", "From Falcão to D'Alessandro and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Internacional best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows more"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -1411,9 +1411,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Internacional**", "El quiz definitivo sobre el Mundial 2006, 2 Libertadores e ídolos de Inter"),
+                ("Desafía tus conocimientos **del Colorado**", "El quiz definitivo sobre el Mundial 2006, 2 Libertadores e ídolos"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Falcão a D'Alessandro y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Internacional"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe mais"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -1460,14 +1460,14 @@ TENANT_CONFIGS = {
         }
     },
     "cruzeiro": {
-        "name": "Quiz para Fãs do Cruzeiro",
+        "name": "Quiz para Fãs da Raposa",
         "colors": [(0, 58, 148), (0, 35, 100), (10, 15, 30)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Cruzeiro**", "O quiz definitivo sobre o Rei de Copas, Tríplice Coroa e conquistas"),
+                ("Desafie seus conhecimentos **da Raposa**", "O quiz definitivo sobre o Rei de Copas, Tríplice Coroa e conquistas"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Tostão e Dirceu Lopes a Ronaldo e o elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Cruzeiro"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de futebol"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -1475,9 +1475,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Cruzeiro** knowledge", "The ultimate trivia about the Rei de Copas, 2003 Treble and Raposa idols"),
+                ("Test your **Raposa** knowledge", "The ultimate trivia about the Rei de Copas, 2003 Treble and club idols"),
                 ("Questions on **titles, legends and derbies**", "From Tostão and Dirceu Lopes to Ronaldo and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Cruzeiro best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows more"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -1485,9 +1485,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Cruzeiro**", "El quiz definitivo sobre el Rei de Copas, Tríplice Coroa e ídolos de Cruzeiro"),
+                ("Desafía tus conocimientos **de la Raposa**", "El quiz definitivo sobre el Rei de Copas, Tríplice Coroa e ídolos"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Tostão y Dirceu Lopes a Ronaldo y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Cruzeiro"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -1502,9 +1502,9 @@ TENANT_CONFIGS = {
         "highlight_color": (201, 149, 44),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Atlético-MG**", "O quiz definitivo sobre a Libertadores 2013, Triplete 2021 e ídolos"),
+                ("Desafie seus conhecimentos **do Galo**", "O quiz definitivo sobre a Libertadores 2013, Triplete 2021 e ídolos"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Reinaldo e Dadá Maravilha a Hulk e o elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Atlético-MG"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de futebol"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -1512,9 +1512,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Atlético-MG** knowledge", "The ultimate trivia about the 2013 Libertadores, 2021 Treble and Galo idols"),
+                ("Test your **Galo** knowledge", "The ultimate trivia about the 2013 Libertadores, 2021 Treble and club idols"),
                 ("Questions on **titles, legends and derbies**", "From Reinaldo and Dadá Maravilha to Hulk and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Atlético-MG best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows more"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -1522,9 +1522,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Atlético-MG**", "El quiz definitivo sobre la Libertadores 2013, Triplete 2021 e ídolos de Atlético"),
+                ("Desafía tus conocimientos **del Galo**", "El quiz definitivo sobre la Libertadores 2013, Triplete 2021 e ídolos"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Reinaldo y Dadá Maravilha a Hulk y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Atlético-MG"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida e descubre quién sabe más"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -1681,14 +1681,14 @@ TENANT_CONFIGS = {
         }
     },
     "bayern": {
-        "name": "Quiz para Fãs do Bayern",
+        "name": "Baviera: Quiz de Futebol",
         "colors": [(20, 0, 5), (150, 0, 20), (10, 0, 2)],
         "highlight_color": (255, 90, 90),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Bayern**", "O quiz definitivo sobre Champions, Bundesligas e a história do Rekordmeister"),
+                ("Desafie seus conhecimentos **da Baviera**", "O quiz definitivo sobre Champions, Bundesligas e a história do futebol em Munique"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Beckenbauer e Gerd Müller a Lewandowski e o elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Bayern"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais da Baviera"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -1696,9 +1696,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "de": [
-                ("Teste dein Wissen über **Bayern**", "Das ultimative Quiz über Meisterschaften, Champions-League-Titel und die Geschichte des Rekordmeisters"),
+                ("Teste dein Wissen über **München**", "Das ultimative Quiz über Meisterschaften, Champions-League-Titel und Fußballgeschichte"),
                 ("Fragen zu **Titeln, Legenden und Klassikern**", "Von Beckenbauer und Gerd Müller bis Lewandowski und dem aktuellen Kader"),
-                ("Fordere einen Freund **per Link** heraus", "Schick das Spiel und finde heraus, wer Bayern am besten kennt"),
+                ("Fordere einen Freund **per Link** heraus", "Schick das Spiel und finde heraus, wer die Rekorde am besten kennt"),
                 ("Dein Ergebnis sofort, **Runde für Runde**", "Punkte, Trefferquote und Fortschritt in jeder Runde"),
                 ("Wer mehr weiß, **steht ganz oben**", "Ranking in Echtzeit zwischen dir und deinen Freunden"),
                 ("Falsch geraten? Die Antwort wird **erklärt**", "Jede Frage zeigt die richtige Lösung und das Warum"),
@@ -1706,9 +1706,9 @@ TENANT_CONFIGS = {
                 ("Komm täglich zurück und **halte deinen Streak**", "Täglicher Streak, Ranking und Verlauf deiner Runden")
             ],
             "en": [
-                ("Test your **Bayern** knowledge", "The ultimate quiz on Champions League, Bundesligas and Rekordmeister history"),
+                ("Test your **Bavaria** knowledge", "The ultimate quiz on Champions League, Bundesligas and Munich football history"),
                 ("Questions on **titles, legends and classics**", "From Beckenbauer and Gerd Müller to Lewandowski and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Bayern best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows Bavaria best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -1716,9 +1716,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Bayern**", "El quiz definitivo sobre Champions, Bundesligas e historia del Rekordmeister"),
+                ("Desafía tus conocimientos **de Baviera**", "El quiz definitivo sobre Champions, Bundesligas e historia del fútbol en Múnich"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Beckenbauer y Gerd Müller a Lewandowski y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Bayern"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de Baviera"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto e evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -1726,9 +1726,9 @@ TENANT_CONFIGS = {
                 ("Vuelve cada día y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "fr": [
-                ("Testez vos connaissances sur **le Bayern**", "Le quiz sur la Ligue des champions, les Bundesligas et l'histoire du Rekordmeister"),
+                ("Testez vos connaissances sur **la Bavière**", "Le quiz sur la Ligue des champions, les Bundesligas et l'histoire du football à Munich"),
                 ("Questions sur **titres, légendes et classiques**", "De Beckenbauer et Gerd Müller à Lewandowski et l'effectif actuel"),
-                ("Défiez un ami **par lien**", "Envoyez la partie et voyez qui connaît le mieux le Bayern"),
+                ("Défiez un ami **par lien**", "Envoyez la partie et voyez qui connaît le mieux la Bavière"),
                 ("Votre score en direct, **manche après manche**", "Points, taux de réussite et progression à chaque partie"),
                 ("Celui qui en sait le plus **prend la tête**", "Classement en temps réel entre vous et vos amis"),
                 ("Une erreur ? La réponse est **expliquée**", "Chaque question affiche la bonne réponse et le pourquoi"),
@@ -1736,7 +1736,7 @@ TENANT_CONFIGS = {
                 ("Revenez chaque jour et **gardez votre série**", "Série quotidienne, classement et historique de vos parties")
             ],
             "ru": [
-                ("Проверьте знания о клубе **«Бавария»**", "Викторина об истории клуба, его титулах и легендах"),
+                ("Проверьте знания о клубе **Баварии**", "Викторина об истории клуба, его титулах и легендах"),
                 ("Легенды, трофеи и **великие матчи**", "Вопросы об истории клуба и его нынешнем составе"),
                 ("Сразитесь с другом **по ссылке**", "Отправьте приглашение и узнайте, кто лучше знает клуб"),
                 ("Ваш результат сразу, **раунд за раундом**", "Очки, точность ответов и прогресс после каждого раунда"),
@@ -1875,14 +1875,14 @@ TENANT_CONFIGS = {
         }
     },
     "chelsea": {
-        "name": "Quiz para Fãs do Chelsea",
+        "name": "The Blues: Quiz de Futebol",
         "colors": [(0, 30, 70), (3, 70, 148), (0, 12, 30)],
         "highlight_color": (255, 193, 7),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Chelsea**", "O quiz definitivo sobre títulos, ídolos e história do Chelsea FC"),
+                ("Desafie seus conhecimentos **dos Blues**", "O quiz definitivo sobre títulos, ídolos e história em Stamford Bridge"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Lampard e Drogba a Hazard e o elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Chelsea"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais dos Blues"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -1890,9 +1890,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Chelsea** knowledge", "The ultimate quiz on titles, legends and Chelsea FC history"),
+                ("Test your **Blues** knowledge", "The ultimate quiz on titles, legends and Stamford Bridge history"),
                 ("Questions on **titles, legends and rivalries**", "From Lampard and Drogba to Hazard and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Chelsea best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows the Blues best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -1900,9 +1900,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Chelsea**", "El quiz definitivo sobre títulos, leyendas e historia del Chelsea FC"),
+                ("Desafía tus conocimientos **de los Blues**", "El quiz definitivo sobre títulos, leyendas e historia en Stamford Bridge"),
                 ("Preguntas sobre **títulos, ídolos y rivalidades**", "De Lampard y Drogba a Hazard y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Chelsea"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de los Blues"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -1910,9 +1910,9 @@ TENANT_CONFIGS = {
                 ("Vuelve cada día y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "fr": [
-                ("Défiez vos connaissances sur **Chelsea**", "Le quiz ultime sur les titres, les légendes et l'histoire de Chelsea FC"),
+                ("Défiez vos connaissances sur **les Blues**", "Le quiz ultime sur les titres, les légendes et l'histoire à Stamford Bridge"),
                 ("Questions sur les **titres, légendes et rivalités**", "De Lampard et Drogba à Hazard jusqu'à l'effectif actuel"),
-                ("Défiez un ami **par lien**", "Envoyez la partie et voyez qui connaît le mieux Chelsea"),
+                ("Défiez un ami **par lien**", "Envoyez la partie et voyez qui connaît le mieux les Blues"),
                 ("Votre score à l'instant, **match après match**", "Points, pourcentage de réussite et progression à chaque manche"),
                 ("Le plus fort **grimpe au sommet**", "Classement en temps réel entre vous et vos amis"),
                 ("Une erreur ? La réponse est **expliquée**", "Chaque question affiche la bonne réponse et pourquoi"),
@@ -1920,9 +1920,9 @@ TENANT_CONFIGS = {
                 ("Revenez chaque jour et **gardez votre série**", "Série quotidienne, classement et historique de vos manches")
             ],
             "id": [
-                ("Uji pengetahuanmu tentang **Chelsea**", "Kuis definitif tentang gelar, legenda, dan sejarah Chelsea FC"),
+                ("Uji pengetahuanmu tentang **The Blues**", "Kuis definitif tentang gelar, legenda, dan sejarah di Stamford Bridge"),
                 ("Pertanyaan tentang **gelar, ikon, dan rivalitas**", "Dari Lampard dan Drogba hingga Hazard dan skuad saat ini"),
-                ("Tantang teman **lewat tautan**", "Kirim pertandingan dan buktikan siapa yang paling tahu tentang Chelsea"),
+                ("Tantang teman **lewat tautan**", "Kirim pertandingan dan buktikan siapa yang paling tahu tentang The Blues"),
                 ("Skormu langsung muncul, **ronde demi ronde**", "Poin, akurasi, dan progres di setiap putaran"),
                 ("Yang paling tahu **berada di puncak**", "Peringkat langsung antara kamu dan teman-temanmu"),
                 ("Salah jawab? Jawabannya ada **penjelasannya**", "Setiap soal menampilkan jawaban yang benar beserta alasannya"),
@@ -1930,9 +1930,9 @@ TENANT_CONFIGS = {
                 ("Kembali tiap hari dan **jaga rentetanmu**", "Rentetan harian, peringkat, dan riwayat pertandinganmu")
             ],
             "zh": [
-                ("测试你对**切尔西**的了解程度", "关于冠军荣誉、传奇球星与切尔西历史的终极问答"),
+                ("测试你对**蓝军**的了解程度", "关于冠军荣誉、传奇球星与斯坦福桥历史的终极问答"),
                 ("题目涵盖**冠军、传奇球星与经典对决**", "从兰帕德、德罗巴到阿扎尔与现今阵容"),
-                ("**通过链接**挑战好友", "发送对局链接，看看谁更懂切尔西"),
+                ("**通过链接**挑战好友", "发送对局链接，看看谁更懂蓝军"),
                 ("成绩**即时呈现，一轮接一轮**", "每轮的得分、正确率与进步一目了然"),
                 ("登上**排行榜**榜首", "你与好友之间的实时排名"),
                 ("答错了？答案**附带解析**", "每道题都会显示正确答案及原因"),
@@ -1952,14 +1952,14 @@ TENANT_CONFIGS = {
         }
     },
     "psg": {
-        "name": "Quiz para Fãs do PSG",
+        "name": "Paris: Quiz de Futebol",
         "colors": [(0, 16, 37), (0, 65, 112), (0, 8, 18)],
         "highlight_color": (218, 41, 28),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do PSG**", "O quiz definitivo sobre títulos, ídolos e história do Paris Saint-Germain"),
+                ("Desafie seus conhecimentos **de Paris**", "O quiz definitivo sobre títulos, ídolos e história no Parc des Princes"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Mbappé e Neymar a Marquinhos e o elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do PSG"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de Paris"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -1967,9 +1967,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "fr": [
-                ("Défiez vos connaissances sur le **PSG**", "Le quiz ultime sur les titres, les légendes et l'histoire du Paris Saint-Germain"),
+                ("Défiez vos connaissances sur **Paris**", "Le quiz ultime sur les titres, les légendes et l'histoire au Parc des Princes"),
                 ("Questions sur les **titres, légendes et classiques**", "De Mbappé et Neymar à Marquinhos et l'effectif actuel"),
-                ("Défiez un ami **par lien**", "Envoyez la partie et voyez qui connaît le mieux le PSG"),
+                ("Défiez un ami **par lien**", "Envoyez la partie et voyez qui connaît le mieux Paris"),
                 ("Votre score à l'instant, **match après match**", "Points, pourcentage de réussite et progression à chaque manche"),
                 ("Le plus fort **grimpe au sommet**", "Classement en temps réel entre vous et vos amis"),
                 ("Une erreur ? La réponse est **expliquée**", "Chaque question affiche la bonne réponse et pourquoi"),
@@ -1977,9 +1977,9 @@ TENANT_CONFIGS = {
                 ("Revenez chaque jour et **gardez votre série**", "Série quotidienne, classement et historique de vos manches")
             ],
             "en": [
-                ("Test your **PSG** knowledge", "The ultimate quiz on titles, legends and Paris Saint-Germain history"),
+                ("Test your **Paris** knowledge", "The ultimate quiz on titles, legends and Parc des Princes history"),
                 ("Questions on **titles, legends and classics**", "From Mbappé and Neymar to Marquinhos and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows PSG best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows Paris best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -1987,9 +1987,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del PSG**", "El quiz definitivo sobre títulos, leyendas e historia del Paris Saint-Germain"),
+                ("Desafía tus conocimientos **de París**", "El quiz definitivo sobre títulos, leyendas e historia en el Parc des Princes"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Mbappé y Neymar a Marquinhos y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del PSG"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de París"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -1997,9 +1997,9 @@ TENANT_CONFIGS = {
                 ("Vuelve cada día y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "de": [
-                ("Teste dein Wissen über **PSG**", "Das ultimative Quiz über Titel, Legenden und die Geschichte von Paris Saint-Germain"),
+                ("Teste dein Wissen über **Paris**", "Das ultimative Quiz über Titel, Legenden und die Geschichte im Parc des Princes"),
                 ("Fragen zu **Titeln, Ikonen und Klassikern**", "Von Mbappé und Neymar bis Marquinhos und dem aktuellen Kader"),
-                ("Fordere Freunde **per Link** heraus", "Sende das Spiel und finde heraus, wer PSG am besten kennt"),
+                ("Fordere Freunde **per Link** heraus", "Sende das Spiel und finde heraus, wer Paris am besten kennt"),
                 ("Dein Punktestand sofort, **Runde für Runde**", "Punkte, Genauigkeit und Fortschritt in jedem Spiel"),
                 ("Wer am meisten weiß, **steht ganz oben**", "Live-Rangliste zwischen dir und deinen Freunden"),
                 ("Falsch geantwortet? Die Antwort wird **erklärt**", "Jede Frage zeigt die richtige Lösung und warum"),
@@ -2007,9 +2007,9 @@ TENANT_CONFIGS = {
                 ("Komm täglich wieder und **halte deine Serie**", "Tägliche Serie, Rangliste und dein Spielverlauf")
             ],
             "id": [
-                ("Uji pengetahuanmu tentang **PSG**", "Kuis definitif tentang gelar, legenda, dan sejarah Paris Saint-Germain"),
+                ("Uji pengetahuanmu tentang **Paris**", "Kuis definitif tentang gelar, legenda, dan sejarah di Parc des Princes"),
                 ("Pertanyaan tentang **gelar, ikon, dan laga klasik**", "Dari Mbappé dan Neymar hingga Marquinhos dan skuad saat ini"),
-                ("Tantang teman **lewat tautan**", "Kirim pertandingan dan buktikan siapa yang paling tahu tentang PSG"),
+                ("Tantang teman **lewat tautan**", "Kirim pertandingan dan buktikan siapa yang paling tahu tentang Paris"),
                 ("Skormu langsung muncul, **ronde demi ronde**", "Poin, akurasi, dan progres di setiap putaran"),
                 ("Yang paling tahu **berada di puncak**", "Peringkat langsung antara kamu dan teman-temanmu"),
                 ("Salah jawab? Jawabannya ada **penjelasannya**", "Setiap soal menampilkan jawaban yang benar beserta alasannya"),
@@ -2017,9 +2017,9 @@ TENANT_CONFIGS = {
                 ("Kembali tiap hari dan **jaga rentetanmu**", "Rentetan harian, peringkat, dan riwayat pertandinganmu")
             ],
             "fa": [
-                ("اطلاعات خود را درباره **PSG** بسنجید", "کوییز جامع درباره جام‌ها، اسطوره‌ها و تاریخ پاری سن ژرمن"),
+                ("اطلاعات خود را درباره **پاریس** بسنجید", "کوییز جامع درباره جام‌ها، اسطوره‌ها و تاریخ پارک د پرنس"),
                 ("سوالات درباره **جام‌ها، اسطوره‌ها و بازی‌های بزرگ**", "از امباپه و نیمار تا مارکینیوس و ترکیب فعلی"),
-                ("دوستت را **با لینک** به چالش بکش", "مسابقه را بفرست و ببین چه کسی PSG را بهتر می‌شناسد"),
+                ("دوستت را **با لینک** به چالش بکش", "مسابقه را بفرست و ببین چه کسی پاریس را بهتر می‌شناسد"),
                 ("امتیازت در لحظه، **دور به دور**", "امتیاز، درصد پاسخ درست و پیشرفت در هر مسابقه"),
                 ("هر که بیشتر بداند **در صدر جدول است**", "رتبه‌بندی لحظه‌ای بین شما و دوستانتان"),
                 ("اشتباه پاسخ دادی؟ جواب **همراه با توضیح** است", "هر سوال گزینه درست و دلیل آن را نشان می‌دهد"),
@@ -2027,9 +2027,9 @@ TENANT_CONFIGS = {
                 ("هر روز برگرد و **روند روزانه‌ات را حفظ کن**", "روند روزانه، جدول امتیازات و سابقه بازی‌ها")
             ],
             "ar": [
-                ("اختبر معلوماتك عن **باريس سان جيرمان**", "الكويز الشامل عن الألقاب، الأساطير وتاريخ باريس سان جيرمان"),
+                ("اختبر معلوماتك عن **نادي باريس**", "الكويز الشامل عن الألقاب، الأساطير وتاريخ حديقة الأمراء"),
                 ("أسئلة عن **الألقاب، النجوم والكلاسيكيات**", "من مبابي ونيمار إلى ماركينيوس والتشكيلة الحالية"),
-                ("تحدَّ صديقاً **عبر الرابط**", "أرسل التحدي واكتشف من يعرف باريس سان جيرمان أكثر"),
+                ("تحدَّ صديقاً **عبر الرابط**", "أرسل التحدي واكتشف من يعرف باريس أكثر"),
                 ("نتيجتك فوراً، **جولة بعد جولة**", "النقاط ونسبة الإجابات الصحيحة والتطور في كل مباراة"),
                 ("من يعرف أكثر **يتصدر الترتيب**", "ترتيب فوري بينك وبين أصدقائك"),
                 ("أخطأت؟ الإجابة تأتيك **مشروحة**", "كل سؤال يوضح الإجابة الصحيحة وسببها"),
@@ -2037,9 +2037,9 @@ TENANT_CONFIGS = {
                 ("عد يومياً و**حافظ على سلسلتك**", "سلسلة يومية وترتيب وسجل مبارياتك")
             ],
             "ru": [
-                ("Проверьте знания о **ПСЖ**", "Викторина о титулах, легендах и истории «Пари Сен-Жермен»"),
+                ("Проверьте знания о клубе **Парижа**", "Викторина о титулах, легендах и истории на «Парк де Пренс»"),
                 ("Вопросы о **титулах, легендах и больших матчах**", "От Раи и Джорджа Веа до Роналдиньо и Мбаппе"),
-                ("Бросьте вызов другу **по ссылке**", "Отправьте раунд и узнайте, кто лучше знает ПСЖ"),
+                ("Бросьте вызов другу **по ссылке**", "Отправьте раунд и узнайте, кто лучше знает Париж"),
                 ("Результат сразу, **раунд за раундом**", "Очки, точность и прогресс в каждом раунде"),
                 ("Знаете больше — **возглавьте таблицу**", "Сравнивайте результаты с друзьями в таблице лидеров"),
                 ("Ошиблись? Ответ будет **с объяснением**", "В каждом вопросе указаны правильный ответ и объяснение"),
@@ -2056,9 +2056,9 @@ TENANT_CONFIGS = {
         "highlight_color": (200, 16, 46),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Liverpool**", "O quiz definitivo sobre títulos, ídolos e história dos Reds"),
+                ("Desafie seus conhecimentos **dos Reds**", "O quiz definitivo sobre títulos, ídolos e história do clube"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Shankly e Gerrard a Salah e ao elenco atual"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Liverpool"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais dos Reds"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -2066,9 +2066,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Liverpool FC** knowledge", "The ultimate quiz on titles, legends and Anfield history"),
+                ("Test your **Reds** knowledge", "The ultimate quiz on titles, legends and Anfield history"),
                 ("Questions on **titles, legends and rivalries**", "From Shankly and Gerrard to Salah and today's squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Liverpool best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows the Reds best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -2076,9 +2076,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Liverpool**", "El quiz definitivo sobre títulos, leyendas e historia de los Reds"),
+                ("Desafía tus conocimientos **de los Reds**", "El quiz definitivo sobre títulos, leyendas e historia del club"),
                 ("Preguntas sobre **títulos, ídolos y rivalidades**", "De Shankly y Gerrard a Salah y la plantilla actual"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Liverpool"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de los Reds"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La resposta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -2086,9 +2086,9 @@ TENANT_CONFIGS = {
                 ("Vuelve cada día y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "de": [
-                ("Teste dein Wissen **über den FC Liverpool**", "Das ultimative Quiz über Titel, Legenden und die Geschichte der Reds"),
+                ("Teste dein Wissen **über die Reds**", "Das ultimative Quiz über Titel, Legenden und Vereinsgeschichte"),
                 ("Fragen zu **Titeln, Ikonen und Derbys**", "Von Shankly und Gerrard bis zu Salah und dem aktuellen Kader"),
-                ("Fordere Freunde **per Link heraus**", "Teile das Spiel und finde heraus, wer Liverpool am besten kennt"),
+                ("Fordere Freunde **per Link heraus**", "Teile das Spiel und finde heraus, wer die Reds am besten kennt"),
                 ("Dein Punktestand sofort, **Runde für Runde**", "Punkte, Genauigkeit und Fortschritt in jedem Spiel"),
                 ("Wer am meisten weiß, **steht ganz oben**", "Live-Rangliste zwischen dir und deinen Freunden"),
                 ("Falsch gelegen? Die Antwort wird **erklärt**", "Jede Frage zeigt die richtige Lösung und warum"),
@@ -2096,9 +2096,9 @@ TENANT_CONFIGS = {
                 ("Komm täglich wieder und **halte deine Serie**", "Tägliche Serie, Bestenliste und Spielverlauf")
             ],
             "id": [
-                ("Uji pengetahuanmu tentang **Liverpool FC**", "Kuis definitif tentang gelar, legenda, dan sejarah Anfield"),
+                ("Uji pengetahuanmu tentang **The Reds**", "Kuis definitif tentang gelar, legenda, dan sejarah Anfield"),
                 ("Pertanyaan tentang **gelar, ikon, dan rivalitas**", "Dari Shankly dan Gerrard hingga Salah dan skuad saat ini"),
-                ("Tantang teman **lewat tautan**", "Kirim pertandingan dan buktikan siapa yang paling tahu tentang Liverpool"),
+                ("Tantang teman **lewat tautan**", "Kirim pertandingan dan buktikan siapa yang paling tahu tentang The Reds"),
                 ("Skormu langsung muncul, **ronde demi ronde**", "Poin, akurasi, dan progres di setiap putaran"),
                 ("Yang paling tahu **berada di puncak**", "Peringkat langsung antara kamu dan teman-temanmu"),
                 ("Salah jawab? Jawabannya ada **penjelasannya**", "Setiap soal menampilkan jawaban yang benar beserta alasannya"),
@@ -2106,9 +2106,9 @@ TENANT_CONFIGS = {
                 ("Kembali tiap hari dan **jaga rentetanmu**", "Rentetan harian, peringkat, dan riwayat pertandinganmu")
             ],
             "nl": [
-                ("Test je kennis over **Liverpool FC**", "De ultieme quiz over titels, legendes en de historie van Anfield"),
+                ("Test je kennis over **The Reds**", "De ultieme quiz over titels, legendes en de historie van Anfield"),
                 ("Vragen over **titels, iconen en rivaliteiten**", "Van Shankly en Gerrard tot Salah en de huidige selectie"),
-                ("Daag een vriend uit **via een link**", "Deel de match en zie wie Liverpool het beste kent"),
+                ("Daag een vriend uit **via een link**", "Deel de match en zie wie The Reds het beste kent"),
                 ("Je score direct in beeld, **ronde na ronde**", "Punten, nauwkeurigheid en voortgang in elk potje"),
                 ("Wie het meeste weet, **staat aan de top**", "Realtime klassement tussen jou en je vrienden"),
                 ("Fout geantwoord? Het antwoord wordt **uitgelegd**", "Elke vraag toont de juiste keuze en waarom"),
@@ -2116,9 +2116,9 @@ TENANT_CONFIGS = {
                 ("Kom dagelijks terug en **behoud je reeks**", "Dagelijkse streak, ranglijst en wedstrijdgeschiedenis")
             ],
             "ar": [
-                ("اختبر معلوماتك **عن ليفربول**", "الكويز الشامل عن الألقاب، الأساطير وتاريخ الأنفيلد"),
+                ("اختبر معلوماتك **عن الريدز**", "الكويز الشامل عن الألقاب، الأساطير وتاريخ الأنفيلد"),
                 ("أسئلة عن **الألقاب، النجوم والكلاسيكيات**", "من شانكلي وجيرارد إلى صلاح والتشكيلة الحالية"),
-                ("تحدَّ صديقك **عبر الرابط**", "أرسل المواجهة واكتشف من يعرف ليفربول أكثر"),
+                ("تحدَّ صديقك **عبر الرابط**", "أرسل المواجهة واكتشف من يعرف الريدز أكثر"),
                 ("نتيجتك فوراً، **جولة بجولة**", "النقاط، نسبة الدقة وتطور مستواك في كل مباراة"),
                 ("الأكثر معرفة **في الصدارة**", "ترتيب فوري بينك وبين أصدقائك"),
                 ("أخطأت؟ الإجابة تأتي **مع الشرح**", "كل سؤال يعرض الإجابة الصحيحة مع بيان السبب"),
@@ -2126,7 +2126,7 @@ TENANT_CONFIGS = {
                 ("عد يومياً وحافظ على **سلسلة أيامك**", "سلسلة متواصلة، ترتيب وسجل مواجهاتك")
             ],
             "ru": [
-                ("Проверьте знания о клубе **«Ливерпуль»**", "Викторина об истории клуба, его титулах и легендах"),
+                ("Проверьте знания о **«Красных»**", "Викторина об истории клуба, его титулах и легендах"),
                 ("Легенды, трофеи и **великие матчи**", "Вопросы об истории клуба и его нынешнем составе"),
                 ("Сразитесь с другом **по ссылке**", "Отправьте приглашение и узнайте, кто лучше знает клуб"),
                 ("Ваш результат сразу, **раунд за раундом**", "Очки, точность ответов и прогресс после каждого раунда"),
@@ -2138,14 +2138,14 @@ TENANT_CONFIGS = {
         }
     },
     "bocajuniors": {
-        "name": "Quiz para Fãs do Boca Juniors",
+        "name": "Quiz para Fãs dos Xeneizes",
         "colors": [(0, 8, 20), (0, 19, 38), (5, 5, 13)],
         "highlight_color": (252, 180, 21),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Boca Juniors**", "O quiz definitivo sobre títulos, ídolos e história Xeneize"),
+                ("Desafie seus conhecimentos **dos Xeneizes**", "O quiz definitivo sobre títulos, ídolos e história em La Bombonera"),
                 ("Perguntas sobre **títulos, ídolos e Superclássicos**", "De Maradona e Riquelme ao elenco atual da Bombonera"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Boca"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais dos Xeneizes"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -2153,9 +2153,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "es": [
-                ("Poné a prueba lo que sabés **del Boca Juniors**", "El quiz definitivo sobre títulos, ídolos e historia Xeneize"),
+                ("Poné a prueba lo que sabés **de los Xeneizes**", "El quiz definitivo sobre títulos, ídolos e historia en La Bombonera"),
                 ("Preguntas sobre **títulos, ídolos y Superclásicos**", "De Maradona y Riquelme al plantel actual de la Bombonera"),
-                ("Desafiá a un amigo **por enlace**", "Mandale la partida y fijate quién sabe más del Boca"),
+                ("Desafiá a un amigo **por enlace**", "Mandale la partida y fijate quién sabe más de los Xeneizes"),
                 ("Tu puntaje al instante, **partida a partida**", "Puntos, porcentaje de acierto y evolución en cada ronda"),
                 ("El que más sabe **llega a la cima**", "Clasificación en tiempo real entre vos y tus amigos"),
                 ("¿Te equivocaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -2163,9 +2163,9 @@ TENANT_CONFIGS = {
                 ("Volvé todos los días y **mantené tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "en": [
-                ("Test your **Boca Juniors** knowledge", "The ultimate quiz on titles, legends and Xeneize history"),
+                ("The **football quiz** for Xeneizes", "The ultimate trivia on titles, legends and La Bombonera history"),
                 ("Questions on **titles, legends and Superclásicos**", "From Maradona and Riquelme to the squad at La Bombonera"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Boca best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows Xeneizes best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -2175,14 +2175,14 @@ TENANT_CONFIGS = {
         }
     },
     "riverplate": {
-        "name": "Quiz para Fãs do River Plate",
+        "name": "Quiz para Fãs dos Millonarios",
         "colors": [(38, 4, 5), (13, 1, 2), (5, 1, 2)],
         "highlight_color": (235, 28, 36),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do River Plate**", "O quiz definitivo sobre títulos, ídolos e história do Millonario"),
-                ("Perguntas sobre **títulos, ídolos e Superclássicos**", "De Di Stéfano e Francescoli ao elenco atual do Monumental"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do River"),
+                ("Desafie seus conhecimentos **dos Millonarios**", "O quiz definitivo sobre títulos, ídolos e história de La Banda"),
+                ("Perguntas sobre **títulos, ídolos e clássicos**", "De Di Stéfano e Francescoli ao elenco atual do Monumental"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de futebol"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -2190,9 +2190,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "es": [
-                ("Poné a prueba lo que sabés **del River Plate**", "El quiz definitivo sobre títulos, ídolos e historia Millonaria"),
-                ("Preguntas sobre **títulos, ídolos y Superclásicos**", "De Di Stéfano y Francescoli al plantel actual del Monumental"),
-                ("Desafiá a un amigo **por enlace**", "Mandale la partida y fijate quién sabe más del River"),
+                ("Poné a prueba lo que sabés **de los Millonarios**", "El quiz definitivo sobre títulos, ídolos e historia de La Banda"),
+                ("Preguntas sobre **títulos, ídolos y clásicos**", "De Di Stéfano y Francescoli al plantel actual del Monumental"),
+                ("Desafiá a un amigo **por enlace**", "Mandale la partida y fijate quién sabe más de fútbol"),
                 ("Tu puntaje al instante, **partida a partida**", "Puntos, porcentaje de acierto y evolución en cada ronda"),
                 ("El que más sabe **llega a la cima**", "Clasificación en tiempo real entre vos y tus amigos"),
                 ("¿Te equivocaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -2200,9 +2200,9 @@ TENANT_CONFIGS = {
                 ("Volvé todos los días y **mantené tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "en": [
-                ("Test your **River Plate** knowledge", "The ultimate quiz on titles, legends and Millonario history"),
-                ("Questions on **titles, legends and Superclásicos**", "From Di Stéfano and Francescoli to the squad at El Monumental"),
-                ("Challenge a friend **by link**", "Send the match and see who knows River best"),
+                ("Test your **Millonarios** knowledge", "The ultimate quiz on titles, legends and La Banda history"),
+                ("Questions on **titles, legends and derbies**", "From Di Stéfano and Francescoli to the squad at El Monumental"),
+                ("Challenge a friend **by link**", "Send the match and see who knows football best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -2212,14 +2212,14 @@ TENANT_CONFIGS = {
         }
     },
     "clubamerica": {
-        "name": "Quiz para Fãs do Club América",
+        "name": "Quiz para Fãs de Las Águilas",
         "colors": [(0, 16, 51), (0, 13, 41), (0, 4, 13)],
         "highlight_color": (254, 225, 43),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Club América**", "O quiz definitivo sobre títulos, ídolos e história Azulcrema"),
+                ("Desafie seus conhecimentos **de Las Águilas**", "O quiz definitivo sobre títulos, ídolos e história Azulcrema"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "De Cuauhtémoc Blanco ao elenco atual do Estádio Azteca"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do América"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de futebol"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -2227,9 +2227,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "es": [
-                ("Ponte a prueba con **el Club América**", "El quiz definitivo sobre títulos, ídolos e historia Azulcrema"),
+                ("Ponte a prueba con **Las Águilas**", "El quiz definitivo sobre títulos, ídolos e historia Azulcrema"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Cuauhtémoc Blanco al plantel actual del Azteca"),
-                ("Reta a un amigo **por enlace**", "Envíale la partida y descubre quién sabe más del América"),
+                ("Reta a un amigo **por enlace**", "Envíale la partida y descubre quién sabe más de fútbol"),
                 ("Tu puntaje al instante, **partida a partida**", "Puntos, porcentaje de acierto y evolución en cada ronda"),
                 ("El que más sabe **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Te equivocaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -2237,9 +2237,9 @@ TENANT_CONFIGS = {
                 ("Vuelve todos los días y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "en": [
-                ("Test your **Club América** knowledge", "The ultimate quiz on titles, legends and Azulcrema history"),
+                ("Test your **Las Águilas** knowledge", "The ultimate quiz on titles, legends and Azulcrema history"),
                 ("Questions on **titles, legends and derbies**", "From Cuauhtémoc Blanco to today's squad at Estadio Azteca"),
-                ("Challenge a friend **by link**", "Send the match and see who knows América best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows football best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -2249,14 +2249,14 @@ TENANT_CONFIGS = {
         }
     },
     "chivas": {
-        "name": "Quiz para Fãs do Chivas",
+        "name": "Quiz para Fãs Rojiblancos",
         "colors": [(38, 3, 8), (13, 1, 3), (8, 0, 2)],
         "highlight_color": (200, 16, 46),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Chivas Guadalajara**", "O quiz definitivo sobre títulos, ídolos e história do Rebaño Sagrado"),
+                ("Desafie seus conhecimentos **dos Rojiblancos**", "O quiz definitivo sobre títulos, ídolos e história do Rebaño Sagrado"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "Do Chava Reyes ao elenco atual do Estádio Akron"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Chivas"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de futebol"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -2264,19 +2264,19 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "es": [
-                ("Ponte a prueba con **el Chivas Guadalajara**", "El quiz definitivo sobre títulos, ídolos e historia del Rebaño Sagrado"),
+                ("Ponte a prueba con **los Rojiblancos**", "El quiz definitivo sobre títulos, ídolos e historia del Rebaño Sagrado"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De Chava Reyes al plantel actual del Estadio Akron"),
-                ("Reta a un amigo **por enlace**", "Envíale la partida y descubre quién sabe más del Chivas"),
+                ("Reta a un amigo **por enlace**", "Envíale la partida y descubre quién sabe más de fútbol"),
                 ("Tu puntaje al instante, **partida a partida**", "Puntos, porcentaje de acierto y evolución en cada ronda"),
                 ("El que más sabe **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Te equivocaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
-                ("¿Te trabaste? **Usa una pista**", "Una ajuda por pregunta, quando a necesites"),
+                ("¿Te trabaste? **Usa una pista**", "Una ayuda por pregunta, cuando la necesites"),
                 ("Vuelve todos los días y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "en": [
-                ("Test your **Chivas Guadalajara** knowledge", "The ultimate quiz on titles, legends and Rebaño Sagrado history"),
-                ("Questions on **titles, legends and Clásicos**", "From Chava Reyes to today's squad at Estadio Akron"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Chivas best"),
+                ("Test your **Rojiblancos** knowledge", "The ultimate quiz on titles, legends and Rebaño Sagrado history"),
+                ("Questions on **titles, legends and derbies**", "From Chava Reyes to today's squad at Estadio Akron"),
+                ("Challenge a friend **by link**", "Send the match and see who knows football best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -2286,14 +2286,14 @@ TENANT_CONFIGS = {
         }
     },
     "cruzazul": {
-        "name": "Quiz para Fãs do Cruz Azul",
+        "name": "Quiz para Fãs de La Máquina",
         "colors": [(0, 18, 48), (0, 9, 24), (0, 7, 20)],
         "highlight_color": (125, 211, 252),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Cruz Azul**", "O quiz sobre títulos, ídolos e história de La Máquina"),
+                ("Desafie seus conhecimentos **de La Máquina**", "O quiz sobre títulos, ídolos e história Cementera"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "Do Clásico Joven aos grandes nomes da Máquina Cementera"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Cruz Azul"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de futebol"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -2301,26 +2301,26 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "es": [
-                ("Ponte a prueba con **el Cruz Azul**", "El quiz sobre títulos, ídolos e historia de La Máquina"),
+                ("Ponte a prueba con **La Máquina**", "El quiz sobre títulos, ídolos e historia Cementera"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "Del Clásico Joven a los grandes nombres de la Máquina Cementera"),
-                ("Reta a un amigo **por enlace**", "Envíale la partida y descubre quién sabe más del Cruz Azul"),
+                ("Reta a un amigo **por enlace**", "Envíale la partida y descubre quién sabe más de fútbol"),
                 ("Tu puntaje al instante, **partida a partida**", "Puntos, porcentaje de acierto y evolución en cada ronda"),
                 ("El que más sabe **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Te equivocaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
-                ("¿Te trabaste? **Usa una pista**", "Una ayuda por pregunta, cuando la necesites"),
+                ("¿Te trabaste? **Usa una pista**", "Una ayuda por pregunta, quando la necesites"),
                 ("Vuelve todos los días y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ]
         }
     },
     "tigres": {
-        "name": "Quiz para Fãs do Tigres",
+        "name": "Quiz para Fãs dos Felinos",
         "colors": [(0, 22, 51), (0, 10, 26), (0, 6, 15)],
         "highlight_color": (248, 185, 35),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Tigres**", "O quiz sobre títulos, ídolos e história de El Volcán"),
+                ("Desafie seus conhecimentos **dos Felinos**", "O quiz sobre títulos, ídolos e história de El Volcán"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "Do Clásico Regiomontano aos grandes nomes do clube"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Tigres"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de futebol"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -2328,9 +2328,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "es": [
-                ("Ponte a prueba con **Tigres**", "El quiz sobre títulos, ídolos e historia de El Volcán"),
+                ("Ponte a prueba con **los Felinos**", "El quiz sobre títulos, ídolos e historia de El Volcán"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "Del Clásico Regiomontano a los grandes nombres del club"),
-                ("Reta a un amigo **por enlace**", "Envíale la partida y descubre quién sabe más de Tigres"),
+                ("Reta a un amigo **por enlace**", "Envíale la partida y descubre quién sabe más de fútbol"),
                 ("Tu puntaje al instante, **partida a partida**", "Puntos, porcentaje de acierto y evolución en cada ronda"),
                 ("El que más sabe **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Te equivocaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -2340,14 +2340,14 @@ TENANT_CONFIGS = {
         }
     },
     "alhilal": {
-        "name": "Quiz para Fãs do Al-Hilal",
+        "name": "Quiz para Fãs do Al-Za'eem",
         "colors": [(0, 17, 38), (0, 80, 179), (0, 6, 13)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Al-Hilal**", "O quiz completo sobre o Al-Hilal, seus títulos e sua história"),
+                ("Desafie seus conhecimentos **do Al-Za'eem**", "O quiz completo sobre a Onda Azul, seus títulos e sua história"),
                 ("Perguntas sobre **títulos, ídolos e o Derby de Riad**", "Da hegemonia na AFC Champions League a ídolos como Sami Al-Jaber"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Al-Hilal"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de futebol"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -2355,9 +2355,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Al-Hilal** knowledge", "The comprehensive quiz on Al-Hilal, its titles and history"),
+                ("Test your **Al-Za'eem** knowledge", "The comprehensive quiz on the Blue Waves, titles and history"),
                 ("Questions on **titles, legends and the Riyadh Derby**", "From AFC Champions League dominance to legends like Sami Al-Jaber"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Al-Hilal best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows football best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -2365,9 +2365,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "ar": [
-                ("اختبر معلوماتك عن **الهلال**", "كويز شامل عن الهلال وألقابه وتاريخه العريق"),
+                ("اختبر معلوماتك عن **الزعيم**", "كويز شامل عن الموج الأزرق وألقابه وتاريخه العريق"),
                 ("أسئلة عن **الألقاب والأساطير وديربي الرياض**", "من هيمنة دوري أبطال آسيا إلى أساطير مثل سامي الجابر"),
-                ("تحدَّ صديقًا **عبر رابط**", "أرسل الجولة واكتشف من يعرف الهلال أكثر"),
+                ("تحدَّ صديقًا **عبر رابط**", "أرسل الجولة واكتشف من يعرف كرة القدم أكثر"),
                 ("نتيجتك فورًا، **جولة بعد جولة**", "النقاط ونسبة الإجابات الصحيحة والتقدم في كل جولة"),
                 ("الأكثر معرفة **يتصدر الترتيب**", "ترتيب مباشر بينك وبين أصدقائك"),
                 ("أخطأت؟ الإجابة **مشروحة**", "كل سؤال يعرض الإجابة الصحيحة وسببها"),
@@ -2375,26 +2375,26 @@ TENANT_CONFIGS = {
                 ("عد كل يوم **وحافظ على تتابعك**", "تتابع يومي وترتيب وسجل لجولاتك")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Al-Hilal**", "El quiz definitivo sobre el Al-Hilal, sus títulos y su historia"),
+                ("Desafía tus conocimientos **del Al-Za'eem**", "El quiz definitivo sobre la Onda Azul, sus títulos y su historia"),
                 ("Preguntas sobre **títulos, ídolos y el Derbi de Riad**", "De la hegemonía en la AFC Champions League a ídolos como Sami Al-Jaber"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y mira quién sabe más del Al-Hilal"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y mira quién sabe más de fútbol"),
                 ("Tu marcador al instante, **ronda a ronda**", "Puntuación, porcentaje de aciertos y evolución en cada partida"),
                 ("Quien sabe más **llega a la cima**", "Ranking en tiempo real entre tú y tus amigos"),
-                ("¿Fallaste? La respuesta **viene explicada**", "Cada pregunta muestra la correcta y el porqué"),
+                ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
                 ("¿Te trabaste? **Usa una pista**", "Una ayuda por pregunta, cuando la necesites"),
                 ("Vuelve cada día y **mantén tu racha**", "Racha diaria, ranking e historial de tus partidas")
             ]
         }
     },
     "alahly": {
-        "name": "Quiz para Fãs do Al Ahly",
+        "name": "Quiz para Fãs do Clube do Século",
         "colors": [(38, 3, 3), (179, 16, 16), (13, 0, 0)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Al Ahly**", "O quiz definitivo sobre o Clube do Século, seus títulos e sua história"),
+                ("Desafie seus conhecimentos **do Clube do Século**", "O quiz definitivo sobre o Clube do Século, seus títulos e sua história"),
                 ("Perguntas sobre **títulos, ídolos e o Derby do Cairo**", "Da hegemonia na CAF Champions League a ídolos como Aboutrika"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Al Ahly"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de futebol"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -2402,9 +2402,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Al Ahly** knowledge", "The ultimate quiz on the Club of the Century, its titles and history"),
+                ("Test your **Red Devils** knowledge", "The ultimate quiz on the Club of the Century, its titles and history"),
                 ("Questions on **titles, legends and the Cairo Derby**", "From CAF Champions League dominance to legends like Aboutrika"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Al Ahly best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows football best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -2412,9 +2412,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "ar": [
-                ("اختبر معلوماتك عن **الأهلي**", "أفضل اختبار عن نادي القرن وألقابه وتاريخه العريق"),
+                ("اختبر معلوماتك عن **نادي القرن**", "أفضل اختبار عن نادي القرن وألقابه وتاريخه العريق"),
                 ("أسئلة عن **الألقاب والأساطير وديربي القاهرة**", "من هيمنة دوري أبطال أفريقيا إلى أساطير مثل أبو تريكة"),
-                ("تحدَّ صديقًا **عبر رابط**", "أرسل الجولة واكتشف من يعرف الأهلي أكثر"),
+                ("تحدَّ صديقًا **عبر رابط**", "أرسل الجولة واكتشف من يعرف كرة القدم أكثر"),
                 ("نتيجتك فورًا، **جولة بعد جولة**", "النقاط ونسبة الإجابات الصحيحة والتقدم في كل جولة"),
                 ("الأكثر معرفة **يتصدر الترتيب**", "ترتيب مباشر بينك وبين أصدقائك"),
                 ("أخطأت؟ الإجابة **مشروحة**", "كل سؤال يعرض الإجابة الصحيحة وسببها"),
@@ -2422,9 +2422,9 @@ TENANT_CONFIGS = {
                 ("عد كل يوم **وحافظ على تتابعك**", "تتابع يومي وترتيب وسجل لجولاتك")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Al Ahly**", "El quiz definitivo sobre el Club del Siglo, sus títulos y su historia"),
+                ("Desafía tus conocimientos **de los Diablos Rojos**", "El quiz definitivo sobre el Club del Siglo, sus títulos y su historia"),
                 ("Preguntas sobre **títulos, ídolos y el Derbi de El Cairo**", "De la hegemonía en la CAF Champions League a ídolos como Aboutrika"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Al Ahly"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de fútbol"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -2434,14 +2434,14 @@ TENANT_CONFIGS = {
         }
     },
     "galatasaray": {
-        "name": "Quiz para Fãs do Galatasaray",
+        "name": "Cimbom: Futbol Bilgi Testi",
         "colors": [(38, 3, 10), (169, 4, 50), (13, 1, 4)],
         "highlight_color": (253, 185, 18),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Galatasaray**", "O quiz definitivo sobre títulos, ídolos e história do Cimbom"),
-                ("Perguntas sobre **títulos, ídolos e clássicos**", "Da conquista da Copa da UEFA em 2000 ao elenco atual do Aslan"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Galatasaray"),
+                ("Desafie seus conhecimentos **do Cimbom**", "O quiz definitivo sobre títulos, ídolos e a história em Istambul"),
+                ("Perguntas sobre **títulos, ídolos e clássicos**", "Da conquista da Copa da UEFA em 2000 aos grandes duelos"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Cimbom"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -2449,9 +2449,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "tr": [
-                ("**Galatasaray** bilgini test et", "Cimbom'un tarihi, kupaları ve efsaneleri üzerine en kapsamlı bilgi yarışması"),
-                ("**Kupalar, efsaneler ve klasikler** üzerine sorular", "2000 UEFA Kupası zaferinden Aslan'ın bugünkü kadrosuna kadar"),
-                ("Bir arkadaşını **linkle** meydan oku", "Turu gönder, Galatasaray'ı kim daha iyi biliyor gör"),
+                ("**Cimbom** bilgini test et", "Sarı-kırmızı tarih, kupalar ve efsaneler üzerine en kapsamlı bilgi yarışması"),
+                ("**Kupalar, efsaneler ve klasikler** üzerine sorular", "2000 UEFA Kupası zaferinden bugünkü kadroya kadar"),
+                ("Bir arkadaşını **linkle** meydan oku", "Turu gönder, Cimbom'u kim daha iyi biliyor gör"),
                 ("Skorun anında, **tur be tur**", "Puan, doğru cevap yüzdesi ve her turdaki gelişimin"),
                 ("Daha çok bilen **zirveye çıkar**", "Sen ve arkadaşların arasında gerçek zamanlı sıralama"),
                 ("Yanlış mı bildin? Cevap **açıklamalı gelir**", "Her soru doğru cevabı ve nedenini gösterir"),
@@ -2459,9 +2459,9 @@ TENANT_CONFIGS = {
                 ("Her gün geri gel, **serini koru**", "Günlük seri, sıralama ve tur geçmişin")
             ],
             "en": [
-                ("Test your **Galatasaray** knowledge", "The ultimate quiz on titles, legends and Cimbom history"),
-                ("Questions on **titles, legends and classics**", "From the 2000 UEFA Cup win to today's Aslan squad"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Galatasaray best"),
+                ("The **football quiz** for Cimbom", "The ultimate trivia on European cups, titles and legends"),
+                ("Questions on **titles, legends and classics**", "From the 2000 UEFA Cup triumph to today's star squad"),
+                ("Challenge a friend **by link**", "Send the match and see who knows Cimbom best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -2469,9 +2469,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Galatasaray**", "El quiz definitivo sobre títulos, ídolos e historia del Cimbom"),
-                ("Preguntas sobre **títulos, ídolos y clásicos**", "De la Copa de la UEFA en 2000 al plantel actual de los Leones"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Galatasaray"),
+                ("Desafía tus conocimientos **de Cimbom**", "El quiz definitivo sobre copas europeas, ídolos e historia"),
+                ("Preguntas sobre **títulos, ídolos e clásicos**", "De la Copa de la UEFA en 2000 a las grandes noches europeas"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de Cimbom"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -2479,9 +2479,9 @@ TENANT_CONFIGS = {
                 ("Vuelve cada día y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "de": [
-                ("Teste dein Wissen über **Galatasaray**", "Das ultimative Quiz über Titel, Ikonen und die Geschichte von Cimbom"),
-                ("Fragen zu **Titeln, Legenden und Klassikern**", "Vom UEFA-Pokalsieg 2000 bis zum aktuellen Kader der Löwen"),
-                ("Fordere einen Freund **per Link heraus**", "Teile das Spiel und finde heraus, wer Galatasaray am besten kennt"),
+                ("Teste dein Wissen über **Cimbom**", "Das ultimative Quiz über Europapokale, Ikonen und Geschichte"),
+                ("Fragen zu **Titeln, Legenden und Klassikern**", "Vom UEFA-Pokalsieg 2000 bis zu den großen Derbys"),
+                ("Fordere einen Freund **per Link heraus**", "Teile das Spiel und finde heraus, wer Cimbom am besten kennt"),
                 ("Dein Punktestand sofort, **Runde für Runde**", "Punkte, Genauigkeit und Fortschritt in jedem Spiel"),
                 ("Wer am meisten weiß, **steht ganz oben**", "Live-Rangliste zwischen dir und deinen Freunden"),
                 ("Falsch gelegen? Die Antwort wird **erklärt**", "Jede Frage zeigt die richtige Lösung und warum"),
@@ -2489,10 +2489,10 @@ TENANT_CONFIGS = {
                 ("Komm täglich wieder und **halte deine Serie**", "Tägliche Serie, Bestenliste und Spielverlauf")
             ],
             "ru": [
-                ("Проверьте знания о клубе **«Галатасарай»**", "Викторина об истории клуба, его титулах и легендах"),
+                ("Проверьте знания о клубе **Джимбом**", "Викторина об истории клуба, его трофеях и легендах"),
                 ("Легенды, трофеи и **великие матчи**", "Вопросы об истории клуба и его нынешнем составе"),
                 ("Сразитесь с другом **по ссылке**", "Отправьте приглашение и узнайте, кто лучше знает клуб"),
-                ("Ваш результат сразу, **раунд за раундом**", "Очки, точность ответов и прогресс после каждого раунда"),
+                ("Ваш результат сразу, **раунд за раウンдом**", "Очки, точность ответов и прогресс после каждого раунда"),
                 ("Поднимитесь в **таблице лидеров**", "Сравнивайте результаты с друзьями в реальном времени"),
                 ("Ошиблись? Ответ будет **с объяснением**", "В каждом вопросе указаны правильный ответ и объяснение"),
                 ("Нужна помощь? **Возьмите подсказку**", "Одна подсказка на вопрос, если понадобится помощь"),
@@ -2501,14 +2501,14 @@ TENANT_CONFIGS = {
         }
     },
     "celtic": {
-        "name": "Quiz para Fãs do Celtic",
+        "name": "The Bhoys: Quiz de Futebol",
         "colors": [(5, 26, 7), (27, 94, 32), (2, 13, 4)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Celtic**", "O quiz definitivo sobre títulos, ídolos e história dos Bhoys"),
+                ("Desafie seus conhecimentos **dos Bhoys**", "O quiz definitivo sobre títulos, ídolos e história em Celtic Park"),
                 ("Perguntas sobre **títulos, ídolos e clássicos**", "Dos Lisbon Lions de 1967 ao Old Firm contra o Rangers"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Celtic"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais dos Bhoys"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -2516,9 +2516,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("The **football quiz** for Celtic fans", "Trivia on titles, legends and the Hoops' history"),
+                ("The **football quiz** for The Bhoys", "Trivia on titles, legends and Celtic Park history"),
                 ("Questions on **titles, legends and the Old Firm**", "From the 1967 Lisbon Lions to today's clashes with Rangers"),
-                ("Challenge a friend **by link**", "Send the match and see who knows more about Celtic"),
+                ("Challenge a friend **by link**", "Send the match and see who knows more"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Climb the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -2526,9 +2526,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Celtic**", "El quiz definitivo sobre títulos, ídolos e historia de los Bhoys"),
+                ("Desafía tus conocimientos **de los Bhoys**", "El quiz definitivo sobre títulos, ídolos e historia en Celtic Park"),
                 ("Preguntas sobre **títulos, ídolos y clásicos**", "De los Lisbon Lions de 1967 al Old Firm contra el Rangers"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Celtic"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de los Bhoys"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -2538,14 +2538,14 @@ TENANT_CONFIGS = {
         }
     },
     "rangers": {
-        "name": "Quiz para Fãs do Rangers",
+        "name": "Quiz para Fãs dos Gers",
         "colors": [(0, 26, 48), (0, 102, 178), (0, 13, 24)],
         "highlight_color": (255, 255, 255),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Rangers**", "O quiz completo sobre títulos, ídolos e história dos Gers"),
-                ("Perguntas sobre **títulos, lendas e o Old Firm**", "Dos 55 títulos escoceses à Recopa de 1972 e clássicos com o Celtic"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Rangers"),
+                ("Desafie seus conhecimentos **dos Gers**", "O quiz completo sobre títulos, ídolos e a história em Ibrox"),
+                ("Perguntas sobre **títulos, lendas e o Old Firm**", "Dos 55 títulos escoceses à Recopa de 1972 e clássicos com o rival"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais dos Gers"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -2553,9 +2553,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Rangers** knowledge", "The comprehensive quiz on titles, legends and the Gers' history"),
+                ("The **football quiz** for The Gers", "Trivia on titles, legends and Ibrox Stadium history"),
                 ("Questions on **titles, legends and the Old Firm**", "From 55 league titles and the 1972 Cup Winners' Cup to Ibrox glory"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Rangers best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows The Gers best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -2563,9 +2563,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Rangers**", "El quiz completo sobre títulos, ídolos e historia de los Gers"),
-                ("Preguntas sobre **títulos, leyendas y el Old Firm**", "De los 55 títulos de liga a la Recopa de 1972 y clásicos ante el Celtic"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Rangers"),
+                ("Desafía tus conocimientos **de The Gers**", "El quiz completo sobre títulos, ídolos e historia en Ibrox"),
+                ("Preguntas sobre **títulos, leyendas y el Old Firm**", "De los 55 títulos de liga a la Recopa de 1972 y los grandes clásicos"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de The Gers"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto y evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -2575,14 +2575,14 @@ TENANT_CONFIGS = {
         }
     },
     "alnassr": {
-        "name": "Quiz para Fãs do Al-Nassr",
+        "name": "Quiz para Fãs de Faris Najd",
         "colors": [(6, 19, 36), (10, 34, 64), (2, 7, 13)],
         "highlight_color": (246, 185, 0),
         "slides_by_locale": {
             "pt": [
-                ("Desafie seus conhecimentos **do Al-Nassr**", "O quiz completo sobre títulos, ídolos e história do Al-Alami"),
+                ("Desafie seus conhecimentos **de Faris Najd**", "O quiz completo sobre títulos, lendas e história dos Cavaleiros de Najd"),
                 ("Perguntas sobre **títulos, lendas e o Derby de Riad**", "De Majed Abdullah a Cristiano Ronaldo e a história dos Cavaleiros de Najd"),
-                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais do Al-Nassr"),
+                ("Desafie um amigo **por link**", "Envie a partida e veja quem sabe mais de futebol"),
                 ("Seu placar na hora, **rodada a rodada**", "Pontuação, percentual de acerto e evolução a cada partida"),
                 ("Quem sabe mais **fica no topo**", "Ranking em tempo real entre você e seus amigos"),
                 ("Errou? A resposta vem **explicada**", "Cada questão mostra a certa e o porquê"),
@@ -2590,9 +2590,9 @@ TENANT_CONFIGS = {
                 ("Volte todo dia e **mantenha a sequência**", "Streak diária, ranking e histórico das suas rodadas")
             ],
             "en": [
-                ("Test your **Al-Nassr** knowledge", "The comprehensive quiz on Al-Alami's titles, legends and history"),
+                ("Test your **Faris Najd** knowledge", "The comprehensive quiz on titles, legends and Knights of Najd history"),
                 ("Questions on **titles, legends and Riyadh derbies**", "From Majed Abdullah to Cristiano Ronaldo and the FIFA Club World Cup"),
-                ("Challenge a friend **by link**", "Send the match and see who knows Al-Nassr best"),
+                ("Challenge a friend **by link**", "Send the match and see who knows football best"),
                 ("Your score, **instantly, match after match**", "Points, accuracy and progress in every round"),
                 ("Top the **leaderboard**", "Real-time ranking between you and your friends"),
                 ("Got it wrong? The answer comes **explained**", "Every question shows the right one and why"),
@@ -2600,9 +2600,9 @@ TENANT_CONFIGS = {
                 ("Come back daily and **keep your streak**", "Daily streak, ranking and match history")
             ],
             "ar": [
-                ("اختبر معلوماتك عن **نادي النصر**", "الكويز الشامل عن بطولات العالمي، الأساطير وتاريخ فرسان نجد"),
+                ("اختبر معلوماتك عن **فارس نجد**", "الكويز الشامل عن بطولات العالمي، الأساطير وتاريخ فرسان نجد"),
                 ("أسئلة عن **البطولات، الأساطير وديربي الرياض**", "من ماجد عبد الله إلى كريستيانو رونالدو ومشاركات كأس العالم للأندية"),
-                ("تحدَّ صديقك **عبر الرابط**", "أرسل التحدي واكتشف من يعرف النصر أكثر"),
+                ("تحدَّ صديقك **عبر الرابط**", "أرسل التحدي واكتشف من يعرف كرة القدم أكثر"),
                 ("نتيجتك فورية، **جولة بعد جولة**", "النقاط، دقة الإجابات وتطور مستواك في كل مباراة"),
                 ("من يعرف أكثر **يتصدر الترتيب**", "ترتيب مباشر بينك وبين أصدقائك المشجعين"),
                 ("أخطأت؟ الإجابة تأتيك **مشروحة**", "كل سؤال يوضح لك الإجابة الصحيحة والسبب"),
@@ -2610,9 +2610,9 @@ TENANT_CONFIGS = {
                 ("عد يومياً و**حافظ على سلسلتك**", "سلسلة يومية، لوحة الشرف وتاريخ جولاتك")
             ],
             "es": [
-                ("Desafía tus conocimientos **del Al-Nassr**", "El quiz completo sobre títulos, ídolos e historia del Al-Alami"),
+                ("Desafía tus conocimientos **de Faris Najd**", "El quiz completo sobre títulos, ídolos e historia de Caballeros de Najd"),
                 ("Preguntas sobre **títulos, leyendas y el Derbi de Riad**", "De Majed Abdullah a Cristiano Ronaldo y los Caballeros de Najd"),
-                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más del Al-Nassr"),
+                ("Desafía a un amigo **por enlace**", "Envía la partida y descubre quién sabe más de fútbol"),
                 ("Tu marcador al instante, **partida a partida**", "Puntuación, porcentaje de acierto e evolución en cada ronda"),
                 ("Quien sabe más **llega a la cima**", "Clasificación en tiempo real entre tú y tus amigos"),
                 ("¿Fallaste? La respuesta viene **explicada**", "Cada pregunta muestra la correcta y el porqué"),
@@ -2620,9 +2620,9 @@ TENANT_CONFIGS = {
                 ("Vuelve cada día y **mantén tu racha**", "Racha diaria, clasificación e historial de tus partidas")
             ],
             "ru": [
-                ("Проверьте знания о клубе **«Аль-Наср»**", "Викторина об истории клуба, его титулах и легендах"),
+                ("Проверьте знания о клубе **«Рыцари Неджда»**", "Викторина об истории клуба, его титулах и легендах"),
                 ("Легенды, трофеи и **великие матчи**", "Вопросы об истории клуба и его нынешнем составе"),
-                ("Сразитесь с другом **по ссылке**", "Отправьте приглашение и узнайте, кто лучше знает клуб"),
+                ("Сразитесь с другом **по ссылке**", "Отправьте приглашение и узнайте, кто лучше знает футбол"),
                 ("Ваш результат сразу, **раунд за раундом**", "Очки, точность ответов и прогресс после каждого раунда"),
                 ("Поднимитесь в **таблице лидеров**", "Сравнивайте результаты с друзьями в реальном времени"),
                 ("Ошиблись? Ответ будет **с объяснением**", "В каждом вопросе указаны правильный ответ и объяснение"),
@@ -3951,24 +3951,25 @@ TENANT_STORE_LOCALE_OVERRIDES = {
     "flamengo": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"]},
     "bible": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU"], "es": ["es-419", "es-ES", "es-US"]},
     "corinthians": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"], "nl": "nl-NL"},
-    "saopaulo": {"pt": ["pt-BR", "pt-PT"], "en": "en-US", "es": "es-419"},
-    "palmeiras": {"pt": ["pt-BR", "pt-PT"], "en": "en-US", "es": "es-419"},
+    "saopaulo": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": "es-419"},
+    "palmeiras": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": "es-419"},
     "sporting": {"pt": ["pt-PT", "pt-BR"]},
     "benfica": {"pt": ["pt-PT", "pt-BR"]},
     "porto": {"pt": ["pt-PT", "pt-BR"]},
-    "santos": {"pt": ["pt-BR", "pt-PT"], "en": "en-US", "es": "es-419"},
-    "vasco": {"pt": ["pt-BR", "pt-PT"], "en": "en-US", "es": "es-419"},
+    "santos": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": "es-419"},
+    "vasco": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": "es-419"},
     "botafogo": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"], "fr": ["fr-FR", "fr-CA"], "ar": "ar"},
-    "fluminense": {"pt": ["pt-BR", "pt-PT"], "en": "en-US", "es": ["es-419", "es-ES", "es-US"]},
-    "bocajuniors": {"es": "es-419"},
-    "riverplate": {"es": "es-419"},
-    "clubamerica": {"es": "es-419"},
-    "chivas": {"es": "es-419"},
+    "fluminense": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"]},
+    "gremio": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"], "da": "da-DK"},
+    "bocajuniors": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"]},
+    "riverplate": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"]},
+    "clubamerica": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"]},
+    "chivas": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"]},
     "cruzazul": {"es": "es-419"},
     "tigres": {"es": "es-419"},
-    "atleticomg": {"es": "es-419"},
-    "cruzeiro": {"es": "es-419"},
-    "internacional": {"es": "es-419"},
+    "atleticomg": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": "es-419"},
+    "cruzeiro": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": "es-419"},
+    "internacional": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": "es-419"},
     "flagsworld": {"pt": "pt-BR", "en": ["en-US", "en-GB", "en-IN"], "es": ["es-419", "es-ES", "es-US"], "fr": ["fr-FR", "fr-CA"], "de": "de-DE", "id": "id", "it": "it-IT", "tr": "tr"},
     "worldclubs": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"]},
     "realmadrid": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"], "fr": ["fr-FR", "fr-CA"], "de": "de-DE", "id": "id", "ar": "ar", "hr": "hr", "tr": ["tr", "tr-TR"], "zh": "zh-CN", "ca": "ca"},
@@ -3981,7 +3982,7 @@ TENANT_STORE_LOCALE_OVERRIDES = {
     "celtic": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"]},
     "rangers": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"]},
     "alahly": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"], "ar": "ar"},
-    "alnassr": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"], "ar": "ar"},
+    "alnassr": {"pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"], "ar": "ar", "ru": "ru-RU"},
     "galatasaray": {"tr": ["tr", "tr-TR"], "pt": ["pt-BR", "pt-PT"], "en": ["en-US", "en-GB", "en-CA", "en-AU", "en-IN", "en-SG", "en-ZA"], "es": ["es-419", "es-ES", "es-US"], "de": "de-DE"},
     "besiktas": {"tr": "tr-TR", "pt": "pt-BR"},
     "fenerbahce": {"tr": "tr-TR", "pt": "pt-BR"},
@@ -4250,7 +4251,7 @@ def _selfcheck():
 
     # resolve_store_locales: backward compat (no override or string) + new list form
     assert resolve_store_locales("flamengo", "pt") == ["pt-BR", "pt-PT"]
-    assert resolve_store_locales("bocajuniors", "es") == ["es-419"]  # existing string override becomes a 1-item list
+    assert resolve_store_locales("cruzazul", "es") == ["es-419"]  # existing string override becomes a 1-item list
     TENANT_STORE_LOCALE_OVERRIDES["_selfcheck_multi"] = {"en": ["en-US", "en-GB", "en-PH"]}
     assert resolve_store_locales("_selfcheck_multi", "en") == ["en-US", "en-GB", "en-PH"]
     del TENANT_STORE_LOCALE_OVERRIDES["_selfcheck_multi"]
