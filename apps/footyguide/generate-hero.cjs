@@ -64,10 +64,12 @@ async function main() {
       }
     );
 
-    await page.waitForFunction(
-      () => typeof phoneModelLoaded !== 'undefined' && phoneModelLoaded === true,
-      { timeout: 30000 }
-    );
+    if (!['flat', 'bare'].includes(CFG.device3D)) {
+      await page.waitForFunction(
+        () => typeof phoneModelLoaded !== 'undefined' && phoneModelLoaded === true,
+        { timeout: 30000 }
+      );
+    }
 
     const dir = path.join(OUT, locale);
     fs.mkdirSync(dir, { recursive: true });

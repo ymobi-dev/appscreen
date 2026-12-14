@@ -67,14 +67,36 @@ async function generateHeroScreenshots(config) {
         text.subheadlineOpacity = theme.subheadlineOpacity ?? 100;
 
         const screenshot = JSON.parse(JSON.stringify(state.defaults.screenshot));
-        screenshot.use3D = true;
-        screenshot.device3D = config.device3D || theme.device3D || 'iphone';
+        // 'flat' = no 3D model (none exists for Duo/iPad): the capture with a thin bezel and rounded corners.
+        const bare = config.device3D === 'bare'; // asset already contains Apple's bezel (scripts/store/bezel.mjs)
+        const flat = config.device3D === 'flat' || bare;
+        screenshot.use3D = !flat;
+        screenshot.device3D = flat ? 'iphone' : (config.device3D || theme.device3D || 'iphone');
         screenshot.scale = slide.scale ?? theme.scale ?? 84;
         screenshot.x = slide.x ?? theme.x ?? 50;
         screenshot.y = slide.y ?? theme.y ?? 80;
         screenshot.cornerRadius = theme.cornerRadius ?? 28;
         screenshot.rotation3D = { ...(slide.rotation3D || theme.rotation3D || { x: -4, y: -6, z: 0 }) };
-        screenshot.frame.enabled = false;
+        screenshot.frame.enabled = flat && !bare;
+        if (bare) {
+            screenshot.shadow.enabled = false; // 2D shadow follows the rectangle, not the device outline
+            screenshot.cornerRadius = 0;
+            screenshot.rotation = 0;
+            // Gap of ~8% of the canvas height below the subtitle, like the iPhone set; the taller inner canvas needs a different fit.
+            const inner = config.outputDevice === 'iphone-duo-inner';
+            screenshot.scale = inner ? 76 : 72;
+            screenshot.x = 50;
+            screenshot.y = inner ? 78 : 81;
+        } else if (flat) {
+            screenshot.frame.color = '#0b0b0c';
+            screenshot.frame.width = 16;
+            screenshot.cornerRadius = 56;
+            screenshot.rotation = 0;
+            // Same canvas aspect as the capture: 66% wide sits below the headline block.
+            screenshot.scale = 66;
+            screenshot.x = 50;
+            screenshot.y = 65;
+        }
         if (config.frameColor || theme.frameColor) {
             screenshot.frameColor = config.frameColor || theme.frameColor;
         }

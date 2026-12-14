@@ -9,7 +9,7 @@
       width: 1206px;
       height: 2622px;
       background: #0a0907;
-      font-family: -apple-system, BlinkMacSystemFont, "Sora", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Montserrat", sans-serif;
       overflow: hidden;
       color: #fff;
       position: relative;
@@ -21,36 +21,50 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      filter: brightness(0.35) blur(6px);
-      transform: scale(1.02);
+      filter: brightness(0.55);
+    }
+    .status-bar-preserve {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 1206px;
+      height: 155px;
+      overflow: hidden;
+      z-index: 3;
+    }
+    .status-bar-preserve img {
+      width: 1206px;
+      height: 2622px;
+      object-fit: cover;
+      filter: brightness(0.72);
     }
     .container {
       position: relative;
-      z-index: 2;
+      z-index: 4;
       width: 100%;
       height: 100%;
       display: flex;
       flex-direction: column;
-      justify-content: flex-end;
-      padding: 60px 48px 120px;
+      justify-content: flex-start;
+      padding: 440px 44px 0;
     }
     .share-modal {
       background: #141311;
       border-radius: 44px;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.85);
-      padding: 48px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.9);
+      padding: 44px;
       display: flex;
       flex-direction: column;
-      gap: 36px;
+      gap: 32px;
     }
     .handle-bar {
       width: 80px;
       height: 8px;
-      background: rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.22);
       border-radius: 999px;
       align-self: center;
-      margin-bottom: 8px;
+      margin-bottom: 4px;
     }
     .modal-title-row {
       display: flex;
@@ -60,9 +74,21 @@
     .modal-title {
       font-size: 38px;
       font-weight: 700;
+      letter-spacing: -0.5px;
       display: flex;
       align-items: center;
       gap: 16px;
+    }
+    .title-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(0, 230, 118, 0.14);
+      border: 1px solid rgba(0, 230, 118, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #00e676;
     }
     .modal-close {
       width: 48px;
@@ -73,13 +99,13 @@
       align-items: center;
       justify-content: center;
       font-size: 24px;
-      color: rgba(255, 255, 255, 0.6);
+      color: rgba(255, 255, 255, 0.65);
     }
     .preview-card {
       background: #0e0d0b;
       border-radius: 28px;
       overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.1);
     }
     .preview-img {
       width: 100%;
@@ -87,15 +113,16 @@
       display: block;
     }
     .preview-info {
-      padding: 32px;
+      padding: 28px 32px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
     }
     .preview-title {
       font-size: 32px;
       font-weight: 700;
       color: #fff;
+      letter-spacing: -0.4px;
     }
     .preview-desc {
       font-size: 26px;
@@ -103,11 +130,11 @@
       font-weight: 600;
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
     .preview-link {
       font-size: 22px;
-      color: rgba(255, 255, 255, 0.45);
+      color: rgba(255, 255, 255, 0.48);
       font-weight: 500;
     }
     .share-targets {
@@ -115,6 +142,7 @@
       grid-template-columns: repeat(4, 1fr);
       gap: 24px;
       text-align: center;
+      padding-top: 4px;
     }
     .target-btn {
       display: flex;
@@ -123,34 +151,39 @@
       gap: 14px;
     }
     .target-icon {
-      width: 110px;
-      height: 110px;
-      border-radius: 30px;
+      width: 108px;
+      height: 108px;
+      border-radius: 28px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 44px;
     }
     .target-label {
-      font-size: 22px;
-      font-weight: 500;
-      color: rgba(255, 255, 255, 0.85);
+      font-size: 23px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.9);
     }
-    .icon-whatsapp { background: #25d366; color: #fff; }
-    .icon-copy { background: rgba(255, 255, 255, 0.12); color: #fff; }
+    .icon-whatsapp { background: #25d366; color: #fff; box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35); }
+    .icon-copy { background: rgba(255, 255, 255, 0.12); color: #fff; border: 1px solid rgba(255,255,255,0.14); }
     .icon-instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: #fff; }
-    .icon-more { background: rgba(255, 255, 255, 0.12); color: #fff; }
+    .icon-more { background: rgba(255, 255, 255, 0.12); color: #fff; border: 1px solid rgba(255,255,255,0.14); }
   </style>
 </head>
 <body>
-  <img class="background-screen" src="../assets/raw/game-bg.png" alt="Background">
+  <img id="bg-img" class="background-screen" src="../assets/android/slide-2-game.png" alt="Background">
+  <div class="status-bar-preserve">
+    <img id="sb-img" src="../assets/android/slide-2-game.png" alt="Status Bar">
+  </div>
 
   <div class="container">
     <div class="share-modal">
       <div class="handle-bar"></div>
       <div class="modal-title-row">
         <div class="modal-title">
-          <span>📤</span> Compartilhar Jogo
+          <div class="title-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          </div>
+          Compartilhar Jogo
         </div>
         <div class="modal-close">✕</div>
       </div>
@@ -159,26 +192,37 @@
         <img class="preview-img" src="../assets/raw/match-og.png" alt="Preview da Partida">
         <div class="preview-info">
           <div class="preview-title">São Paulo x Corinthians</div>
-          <div class="preview-desc">📺 Onde assistir: TV Globo & Premiere</div>
+          <div class="preview-desc">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00e676" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/></svg>
+            Onde assistir: TV Globo &amp; Premiere
+          </div>
           <div class="preview-link">footyguide.app/jogo/saopaulo_vs_corinthians</div>
         </div>
       </div>
 
       <div class="share-targets">
         <div class="target-btn">
-          <div class="target-icon icon-whatsapp">💬</div>
+          <div class="target-icon icon-whatsapp">
+            <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </div>
           <span class="target-label">WhatsApp</span>
         </div>
         <div class="target-btn">
-          <div class="target-icon icon-copy">🔗</div>
+          <div class="target-icon icon-copy">
+            <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          </div>
           <span class="target-label">Copiar Link</span>
         </div>
         <div class="target-btn">
-          <div class="target-icon icon-instagram">📸</div>
+          <div class="target-icon icon-instagram">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </div>
           <span class="target-label">Stories</span>
         </div>
         <div class="target-btn">
-          <div class="target-icon icon-more">•••</div>
+          <div class="target-icon icon-more">
+            <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+          </div>
           <span class="target-label">Mais</span>
         </div>
       </div>

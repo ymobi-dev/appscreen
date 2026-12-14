@@ -2,7 +2,7 @@
   "pt-BR": {
     "slides": [
       [
-        "Leia a Bíblia em **1 ano**",
+        "Leia a Bíblia em **1 ano**",
         "Um plano diário em leituras curtas."
       ],
       [
@@ -107,6 +107,222 @@
       ]
     ]
   },
+  "en-GB": {
+    "slides": [
+      [
+        "Read the Bible in **1 year**",
+        "A daily plan with short readings."
+      ],
+      [
+        "Journeys for **real life**",
+        "Bible readings for every season."
+      ],
+      [
+        "**Listen to the Bible** anywhere",
+        "Offline audio at your own pace."
+      ],
+      [
+        "Understand every **verse**",
+        "AI explanations with context and practical insight."
+      ],
+      [
+        "The daily verse on your **screen**",
+        "Check your widget without opening the app."
+      ],
+      [
+        "More **focus** for reading",
+        "A more immersive reading experience."
+      ],
+      [
+        "Read without the **internet**",
+        "The Almeida Bible is available offline."
+      ],
+      [
+        "Share the **Word**",
+        "Send verses to people you care about."
+      ]
+    ]
+  },
+  "en-AU": {
+    "slides": [
+      [
+        "Read the Bible in **1 year**",
+        "A daily plan with short readings."
+      ],
+      [
+        "Journeys for **real life**",
+        "Bible readings for every season."
+      ],
+      [
+        "**Listen to the Bible** anywhere",
+        "Offline audio at your own pace."
+      ],
+      [
+        "Understand every **verse**",
+        "AI explanations with context and practical insight."
+      ],
+      [
+        "The daily verse on your **screen**",
+        "Check your widget without opening the app."
+      ],
+      [
+        "More **focus** for reading",
+        "A more immersive reading experience."
+      ],
+      [
+        "Read without the **internet**",
+        "The Almeida Bible is available offline."
+      ],
+      [
+        "Share the **Word**",
+        "Send verses to people you care about."
+      ]
+    ]
+  },
+  "en-CA": {
+    "slides": [
+      [
+        "Read the Bible in **1 year**",
+        "A daily plan with short readings."
+      ],
+      [
+        "Journeys for **real life**",
+        "Bible readings for every season."
+      ],
+      [
+        "**Listen to the Bible** anywhere",
+        "Offline audio at your own pace."
+      ],
+      [
+        "Understand every **verse**",
+        "AI explanations with context and practical insight."
+      ],
+      [
+        "The daily verse on your **screen**",
+        "Check your widget without opening the app."
+      ],
+      [
+        "More **focus** for reading",
+        "A more immersive reading experience."
+      ],
+      [
+        "Read without the **internet**",
+        "The Almeida Bible is available offline."
+      ],
+      [
+        "Share the **Word**",
+        "Send verses to people you care about."
+      ]
+    ]
+  },
+  "en-IN": {
+    "slides": [
+      [
+        "Read the Bible in **1 year**",
+        "A daily plan with short readings."
+      ],
+      [
+        "Journeys for **real life**",
+        "Bible readings for every season."
+      ],
+      [
+        "**Listen to the Bible** anywhere",
+        "Offline audio at your own pace."
+      ],
+      [
+        "Understand every **verse**",
+        "AI explanations with context and practical insight."
+      ],
+      [
+        "The daily verse on your **screen**",
+        "Check your widget without opening the app."
+      ],
+      [
+        "More **focus** for reading",
+        "A more immersive reading experience."
+      ],
+      [
+        "Read without the **internet**",
+        "The Almeida Bible is available offline."
+      ],
+      [
+        "Share the **Word**",
+        "Send verses to people you care about."
+      ]
+    ]
+  },
+  "en-SG": {
+    "slides": [
+      [
+        "Read the Bible in **1 year**",
+        "A daily plan with short readings."
+      ],
+      [
+        "Journeys for **real life**",
+        "Bible readings for every season."
+      ],
+      [
+        "**Listen to the Bible** anywhere",
+        "Offline audio at your own pace."
+      ],
+      [
+        "Understand every **verse**",
+        "AI explanations with context and practical insight."
+      ],
+      [
+        "The daily verse on your **screen**",
+        "Check your widget without opening the app."
+      ],
+      [
+        "More **focus** for reading",
+        "A more immersive reading experience."
+      ],
+      [
+        "Read without the **internet**",
+        "The Almeida Bible is available offline."
+      ],
+      [
+        "Share the **Word**",
+        "Send verses to people you care about."
+      ]
+    ]
+  },
+  "en-ZA": {
+    "slides": [
+      [
+        "Read the Bible in **1 year**",
+        "A daily plan with short readings."
+      ],
+      [
+        "Journeys for **real life**",
+        "Bible readings for every season."
+      ],
+      [
+        "**Listen to the Bible** anywhere",
+        "Offline audio at your own pace."
+      ],
+      [
+        "Understand every **verse**",
+        "AI explanations with context and practical insight."
+      ],
+      [
+        "The daily verse on your **screen**",
+        "Check your widget without opening the app."
+      ],
+      [
+        "More **focus** for reading",
+        "A more immersive reading experience."
+      ],
+      [
+        "Read without the **internet**",
+        "The Almeida Bible is available offline."
+      ],
+      [
+        "Share the **Word**",
+        "Send verses to people you care about."
+      ]
+    ]
+  },
   "es-419": {
     "slides": [
       [
@@ -122,8 +338,8 @@
         "Audio sin conexión para seguir a tu ritmo."
       ],
       [
-        "Comprende cada **versículo**",
-        "IA con contexto y aplicación práctica."
+        "Lee a tu manera",
+        "Elige entre el tema claro y el oscuro."
       ],
       [
         "El versículo del día en tu **pantalla**",
@@ -140,6 +356,114 @@
       [
         "Comparte la **Palabra**",
         "Envía versículos a quienes quieres."
+      ]
+    ]
+  },
+  "es-ES": {
+    "slides": [
+      [
+        "Lee la Biblia en **1 año**",
+        "Un plan diario en lecturas breves."
+      ],
+      [
+        "Jornadas para la **vida real**",
+        "Lecturas bíblicas para cada etapa."
+      ],
+      [
+        "**Escucha la Biblia** donde estés",
+        "Audio sin conexión para seguir a tu ritmo."
+      ],
+      [
+        "Lee a tu manera",
+        "Elige entre el tema claro y el oscuro."
+      ],
+      [
+        "El versículo del día en tu **pantalla**",
+        "Consúltalo en el widget sin abrir la app."
+      ],
+      [
+        "Más **concentración** al leer",
+        "Una experiencia de lectura más inmersiva."
+      ],
+      [
+        "Lee sin **internet**",
+        "Biblia Reina-Valera disponible sin conexión."
+      ],
+      [
+        "Comparte la **Palabra**",
+        "Envía versículos a quienes quieres."
+      ]
+    ]
+  },
+  "es-US": {
+    "slides": [
+      [
+        "Lee la Biblia en **1 año**",
+        "Un plan diario en lecturas breves."
+      ],
+      [
+        "Jornadas para la **vida real**",
+        "Lecturas bíblicas para cada etapa."
+      ],
+      [
+        "**Escucha la Biblia** donde estés",
+        "Audio sin conexión para seguir a tu ritmo."
+      ],
+      [
+        "Lee a tu manera",
+        "Elige entre el tema claro y el oscuro."
+      ],
+      [
+        "El versículo del día en tu **pantalla**",
+        "Consúltalo en el widget sin abrir la app."
+      ],
+      [
+        "Más **concentración** al leer",
+        "Una experiencia de lectura más inmersiva."
+      ],
+      [
+        "Lee sin **internet**",
+        "Biblia Reina-Valera disponible sin conexión."
+      ],
+      [
+        "Comparte la **Palabra**",
+        "Envía versículos a quienes quieres."
+      ]
+    ]
+  },
+  "fr-CA": {
+    "slides": [
+      [
+        "Lire la Bible en **1 an**",
+        "Un plan quotidien en courts passages."
+      ],
+      [
+        "Des parcours pour la **vie réelle**",
+        "Des lectures bibliques pour chaque étape."
+      ],
+      [
+        "**Écoutez la Bible** partout",
+        "Audio hors ligne, à votre rythme."
+      ],
+      [
+        "Comprendre chaque **verset**",
+        "Le thème clair ou sombre, selon vos préférences."
+      ],
+      [
+        "Le verset du jour à l’**écran**",
+        "Consultez le widget sans ouvrir l’app."
+      ],
+      [
+        "Plus de **concentration**",
+        "Une lecture plus immersive."
+      ],
+      [
+        "Lire sans **Internet**",
+        "La Bible Louis Segond est disponible hors ligne."
+      ],
+      [
+        "Partager la **Parole**",
+        "Envoyez des versets à vos proches."
       ]
     ]
   },
@@ -716,330 +1040,6 @@
       [
         "말씀을 **나누세요**",
         "소중한 사람에게 성경 구절을 보내세요."
-      ]
-    ]
-  },
-  "es-ES": {
-    "slides": [
-      [
-        "Lee la Biblia en **1 año**",
-        "Un plan diario en lecturas breves."
-      ],
-      [
-        "Jornadas para la **vida real**",
-        "Lecturas bíblicas para cada etapa."
-      ],
-      [
-        "**Escucha la Biblia** donde estés",
-        "Audio sin conexión para seguir a tu ritmo."
-      ],
-      [
-        "Comprende cada **versículo**",
-        "IA con contexto y aplicación práctica."
-      ],
-      [
-        "El versículo del día en tu **pantalla**",
-        "Consúltalo en el widget sin abrir la app."
-      ],
-      [
-        "Más **concentración** al leer",
-        "Una experiencia de lectura más inmersiva."
-      ],
-      [
-        "Lee sin **internet**",
-        "Biblia Reina-Valera disponible sin conexión."
-      ],
-      [
-        "Comparte la **Palabra**",
-        "Envía versículos a quienes quieres."
-      ]
-    ]
-  },
-  "es-US": {
-    "slides": [
-      [
-        "Lee la Biblia en **1 año**",
-        "Un plan diario en lecturas breves."
-      ],
-      [
-        "Jornadas para la **vida real**",
-        "Lecturas bíblicas para cada etapa."
-      ],
-      [
-        "**Escucha la Biblia** donde estés",
-        "Audio sin conexión para seguir a tu ritmo."
-      ],
-      [
-        "Comprende cada **versículo**",
-        "IA con contexto y aplicación práctica."
-      ],
-      [
-        "El versículo del día en tu **pantalla**",
-        "Consúltalo en el widget sin abrir la app."
-      ],
-      [
-        "Más **concentración** al leer",
-        "Una experiencia de lectura más inmersiva."
-      ],
-      [
-        "Lee sin **internet**",
-        "Biblia Reina-Valera disponible sin conexión."
-      ],
-      [
-        "Comparte la **Palabra**",
-        "Envía versículos a quienes quieres."
-      ]
-    ]
-  },
-  "fr-CA": {
-    "slides": [
-      [
-        "Lire la Bible en **1 an**",
-        "Un plan quotidien en courts passages."
-      ],
-      [
-        "Des parcours pour la **vie réelle**",
-        "Des lectures bibliques pour chaque étape."
-      ],
-      [
-        "**Écoutez la Bible** partout",
-        "Audio hors ligne, à votre rythme."
-      ],
-      [
-        "Comprendre chaque **verset**",
-        "Le thème clair ou sombre, selon vos préférences."
-      ],
-      [
-        "Le verset du jour à l’**écran**",
-        "Consultez le widget sans ouvrir l’app."
-      ],
-      [
-        "Plus de **concentration**",
-        "Une lecture plus immersive."
-      ],
-      [
-        "Lire sans **Internet**",
-        "La Bible Louis Segond est disponible hors ligne."
-      ],
-      [
-        "Partager la **Parole**",
-        "Envoyez des versets à vos proches."
-      ]
-    ]
-  },
-  "en-GB": {
-    "slides": [
-      [
-        "Read the Bible in **1 year**",
-        "A daily plan with short readings."
-      ],
-      [
-        "Journeys for **real life**",
-        "Bible readings for every season."
-      ],
-      [
-        "**Listen to the Bible** anywhere",
-        "Offline audio at your own pace."
-      ],
-      [
-        "Understand every **verse**",
-        "AI explanations with context and practical insight."
-      ],
-      [
-        "The daily verse on your **screen**",
-        "Check your widget without opening the app."
-      ],
-      [
-        "More **focus** for reading",
-        "A more immersive reading experience."
-      ],
-      [
-        "Read without the **internet**",
-        "The Almeida Bible is available offline."
-      ],
-      [
-        "Share the **Word**",
-        "Send verses to people you care about."
-      ]
-    ]
-  },
-  "en-AU": {
-    "slides": [
-      [
-        "Read the Bible in **1 year**",
-        "A daily plan with short readings."
-      ],
-      [
-        "Journeys for **real life**",
-        "Bible readings for every season."
-      ],
-      [
-        "**Listen to the Bible** anywhere",
-        "Offline audio at your own pace."
-      ],
-      [
-        "Understand every **verse**",
-        "AI explanations with context and practical insight."
-      ],
-      [
-        "The daily verse on your **screen**",
-        "Check your widget without opening the app."
-      ],
-      [
-        "More **focus** for reading",
-        "A more immersive reading experience."
-      ],
-      [
-        "Read without the **internet**",
-        "The Almeida Bible is available offline."
-      ],
-      [
-        "Share the **Word**",
-        "Send verses to people you care about."
-      ]
-    ]
-  },
-  "en-CA": {
-    "slides": [
-      [
-        "Read the Bible in **1 year**",
-        "A daily plan with short readings."
-      ],
-      [
-        "Journeys for **real life**",
-        "Bible readings for every season."
-      ],
-      [
-        "**Listen to the Bible** anywhere",
-        "Offline audio at your own pace."
-      ],
-      [
-        "Understand every **verse**",
-        "AI explanations with context and practical insight."
-      ],
-      [
-        "The daily verse on your **screen**",
-        "Check your widget without opening the app."
-      ],
-      [
-        "More **focus** for reading",
-        "A more immersive reading experience."
-      ],
-      [
-        "Read without the **internet**",
-        "The Almeida Bible is available offline."
-      ],
-      [
-        "Share the **Word**",
-        "Send verses to people you care about."
-      ]
-    ]
-  },
-  "en-IN": {
-    "slides": [
-      [
-        "Read the Bible in **1 year**",
-        "A daily plan with short readings."
-      ],
-      [
-        "Journeys for **real life**",
-        "Bible readings for every season."
-      ],
-      [
-        "**Listen to the Bible** anywhere",
-        "Offline audio at your own pace."
-      ],
-      [
-        "Understand every **verse**",
-        "AI explanations with context and practical insight."
-      ],
-      [
-        "The daily verse on your **screen**",
-        "Check your widget without opening the app."
-      ],
-      [
-        "More **focus** for reading",
-        "A more immersive reading experience."
-      ],
-      [
-        "Read without the **internet**",
-        "The Almeida Bible is available offline."
-      ],
-      [
-        "Share the **Word**",
-        "Send verses to people you care about."
-      ]
-    ]
-  },
-  "en-SG": {
-    "slides": [
-      [
-        "Read the Bible in **1 year**",
-        "A daily plan with short readings."
-      ],
-      [
-        "Journeys for **real life**",
-        "Bible readings for every season."
-      ],
-      [
-        "**Listen to the Bible** anywhere",
-        "Offline audio at your own pace."
-      ],
-      [
-        "Understand every **verse**",
-        "AI explanations with context and practical insight."
-      ],
-      [
-        "The daily verse on your **screen**",
-        "Check your widget without opening the app."
-      ],
-      [
-        "More **focus** for reading",
-        "A more immersive reading experience."
-      ],
-      [
-        "Read without the **internet**",
-        "The Almeida Bible is available offline."
-      ],
-      [
-        "Share the **Word**",
-        "Send verses to people you care about."
-      ]
-    ]
-  },
-  "en-ZA": {
-    "slides": [
-      [
-        "Read the Bible in **1 year**",
-        "A daily plan with short readings."
-      ],
-      [
-        "Journeys for **real life**",
-        "Bible readings for every season."
-      ],
-      [
-        "**Listen to the Bible** anywhere",
-        "Offline audio at your own pace."
-      ],
-      [
-        "Understand every **verse**",
-        "AI explanations with context and practical insight."
-      ],
-      [
-        "The daily verse on your **screen**",
-        "Check your widget without opening the app."
-      ],
-      [
-        "More **focus** for reading",
-        "A more immersive reading experience."
-      ],
-      [
-        "Read without the **internet**",
-        "The Almeida Bible is available offline."
-      ],
-      [
-        "Share the **Word**",
-        "Send verses to people you care about."
       ]
     ]
   }

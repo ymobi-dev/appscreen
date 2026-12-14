@@ -122,14 +122,21 @@ const PLATFORMS = {
     frameColor: 'natural',
     w: 1320,
     h: 2868
-  }
+  },
+  // Duo assets already include Apple's bezel ('bare'); iPad uses the flat 2D frame. No Duo/iPad 3D model exists.
+  'ios-duo-outer': { outputDevice: 'iphone-duo-outer', device3D: 'bare', assetSource: 'iphone-duo-outer', frameColor: 'natural' },
+  'ios-duo-inner': { outputDevice: 'iphone-duo-inner', device3D: 'bare', assetSource: 'iphone-duo-inner', frameColor: 'natural' },
+  ipad: { outputDevice: 'ipad-13', device3D: 'flat', assetSource: 'ipad', frameColor: 'natural' }
 };
 
 const plat = PLATFORMS[platformName] || PLATFORMS.android;
 const outDevice = str('OUTPUT_DEVICE', plat.outputDevice);
 const canvasDims = {
   'android-phone': { w: 1080, h: 1920 },
-  'iphone-6.9': { w: 1320, h: 2868 }
+  'iphone-6.9': { w: 1320, h: 2868 },
+  'iphone-duo-outer': { w: 1398, h: 2034 },
+  'iphone-duo-inner': { w: 2007, h: 2853 },
+  'ipad-13': { w: 2064, h: 2752 }
 }[outDevice] || { w: 1080, h: 1920 };
 
 const variantName = str('VARIANT', 'footy-dark');

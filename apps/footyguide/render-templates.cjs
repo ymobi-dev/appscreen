@@ -1,6 +1,4 @@
-// Render HTML templates (Mosaic, Share with OG image, Calendar Notification) to PNGs.
-// Run with: NODE_PATH=$(npm root -g) node apps/footyguide/render-templates.cjs
-
+// Render Share sheet template with platform-native backgrounds (Android 9:41 vs iOS 09:41).
 const { chromium } = require('playwright');
 const path = require('path');
 const fs = require('fs');
@@ -13,57 +11,28 @@ async function render() {
   });
   const page = await ctx.newPage();
 
-  const templates = [
-    {
-      file: 'share.html',
-      outAndroid: 'slide-3-share.png',
-      outIos: 'slide-3-share.png'
-    }
-  ];
+  const filePath = path.join(__dirname, 'templates', 'share.html');
+  const androidOut = path.join(__dirname, 'assets', 'android', 'slide-3-share.png');
+  const iosOut = path.join(__dirname, 'assets', 'iphone', 'slide-3-share.png');
 
-  const baseDir = path.join(__dirname, 'templates');
-  const androidDir = path.join(__dirname, 'assets', 'android');
-  const iosDir = path.join(__dirname, 'assets', 'iphone');
+  await page.goto(`file://${filePath}`, { waitUntil: 'load' });
+  await page.waitForTimeout(500);
+  await page.screenshot({ path: androidOut });
+  console.log(`✅ Saved Android Share screen -> ${androidOut}`);
 
-  fs.mkdirSync(androidDir, { recursive: true });
-  fs.mkdirSync(iosDir, { recursive: true });
-
-  for (const t of templates) {
-    const filePath = path.join(baseDir, t.file);
-    console.log(`Rendering ${t.file}...`);
-    await page.goto(`file://${filePath}`, { waitUntil: 'load' });
-    await page.waitForTimeout(1000);
-
-    const androidOut = path.join(androidDir, t.outAndroid);
-    const iosOut = path.join(iosDir, t.outIos);
-
-    await page.screenshot({ path: androidOut });
-    await page.screenshot({ path: iosOut });
-    console.log(`  -> Saved ${androidOut}`);
-  }
-
-  // Also copy the 4 static app screens to iphone assets
-  const staticScreens = [
-    'slide-2-game.png',
-    'slide-4-home.png',
-    'slide-5-standings.png',
-    'slide-6-channels.png'
-  ];
-
-  for (const s of staticScreens) {
-    const src = path.join(androidDir, s);
-    const dst = path.join(iosDir, s);
-    if (fs.existsSync(src)) {
-      fs.copyFileSync(src, dst);
-      console.log(`  -> Copied ${s} to iOS assets`);
-    }
-  }
+  // Switch background to native iOS slide-2-game.png
+  await page.evaluate(() => {
+    document.getElementById('bg-img').src = '../assets/iphone/slide-2-game.png';
+    document.getElementById('sb-img').src = '../assets/iphone/slide-2-game.png';
+  });
+  await page.waitForTimeout(500);
+  await page.screenshot({ path: iosOut });
+  console.log(`✅ Saved iOS Share screen -> ${iosOut}`);
 
   await browser.close();
-  console.log('✅ All template assets generated successfully.');
 }
 
 render().catch((err) => {
-  console.error('Failed to render templates:', err);
+  console.error('Failed to render share template:', err);
   process.exit(1);
 });

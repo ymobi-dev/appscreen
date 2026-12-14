@@ -823,13 +823,9 @@ function renderThreeJSToCanvas(targetCanvas, width, height) {
             const screenshotScale = ss.scale / 100;
             phonePivot.scale.setScalar(screenshotScale);
 
-            // Position: match 2D behavior where available space depends on (1 - scale)
-            // This ensures same percentages look the same in 2D and 3D
-            // X uses smaller factor (1.1) since canvas is taller than wide (400x700 aspect)
-            const availableSpaceY = (1 - screenshotScale) * 2;
-            const availableSpaceX = (1 - screenshotScale) * 0.9;
-            const xOffset = ((ss.x - 50) / 50) * availableSpaceX;
-            const yOffset = -((ss.y - 50) / 50) * availableSpaceY; // Inverted for 3D
+            // Position: linear mapping where 50 is center and values > 50 move down/right
+            const xOffset = ((ss.x - 50) / 50) * 1.5;
+            const yOffset = -((ss.y - 50) / 50) * 1.8; // Inverted for 3D
             phonePivot.position.set(
                 xOffset + basePositionOffset.x,
                 yOffset + basePositionOffset.y,
@@ -1029,13 +1025,11 @@ function renderThreeJSForScreenshot(targetCanvas, width, height, screenshotIndex
         (rotation3D.z + modelRot.z) * Math.PI / 180
     );
 
-    // Apply scale and position (matching 2D behavior)
+    // Apply scale and position (linear mapping where 50 is center)
     const screenshotScale = ss.scale / 100;
     pivotToUse.scale.setScalar(screenshotScale);
-    const availableSpaceY = (1 - screenshotScale) * 2;
-    const availableSpaceX = (1 - screenshotScale) * 0.9;
-    const xOffset = ((ss.x - 50) / 50) * availableSpaceX;
-    const yOffset = -((ss.y - 50) / 50) * availableSpaceY;
+    const xOffset = ((ss.x - 50) / 50) * 1.5;
+    const yOffset = -((ss.y - 50) / 50) * 1.8;
     pivotToUse.position.set(
         xOffset + basePositionOffset.x,
         yOffset + basePositionOffset.y,
