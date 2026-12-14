@@ -36,14 +36,15 @@ SUBHEAD_STYLE = TextStyle(color=(210, 210, 220), shadow_alpha=70)
 
 APP_ROOT = os.path.dirname(os.path.abspath(__file__))
 FONTS_DIR = os.path.join(APP_ROOT, "fonts")
-ASSETS_DIR = os.path.join(APP_ROOT, "assets")
+ASSETS_DIR = os.environ.get("B365_ASSETS_DIR") or os.path.join(APP_ROOT, "assets")
 BASE_OUTPUT_DIR = os.path.join(APP_ROOT, "output")
 
 # MAPEAMENTO DE LOCALE PARA PASTA DE ASSETS
 LOCALE_TO_FOLDER = {
-    "pt-BR": "pt", "pt-PT": "pt",
+    "pt-BR": "pt", "pt-PT": "pt-PT",
     "en-US": "en", "en-GB": "en", "en-AU": "en", "en-CA": "en",
-    "es-419": "es", "es-ES": "es", "es-MX": "es",
+    "en-IN": "en", "en-SG": "en", "en-ZA": "en",
+    "es-419": "es", "es-ES": "es", "es-MX": "es", "es-US": "es",
     "fr-FR": "fr", "fr-CA": "fr",
     "id": "id", "fil": "fil", "de-DE": "de", "sw": "sw", "vi": "vi",
     "it-IT": "it", "nl-NL": "nl", "sv-SE": "sv",
@@ -53,19 +54,22 @@ LOCALE_TO_FOLDER = {
     "ko-KR": "ko", "ko": "ko"
 }
 
-# COREOGRAFIA CINEMATOGRÁFICA (8 SLIDES)
+# App-store mockup proportions from the approved PT-BR proposal.
 SLIDE_CONFIGS = {
-    0: {"scale": 0.86, "angle": 5,  "x_off": 0},    # Home
-    1: {"scale": 0.86, "angle": -4, "x_off": 60},   # Salmo 91
-    2: {"scale": 0.89, "angle": 0,  "x_off": 0},    # Leitura
-    3: {"scale": 0.86, "angle": 6,  "x_off": -70},  # Áudio
-    4: {"scale": 0.86, "angle": -5, "x_off": 50},   # Traduções
-    5: {"scale": 0.86, "angle": 4,  "x_off": -40},  # Social
-    6: {"scale": 0.89, "angle": 0,  "x_off": 0},    # Tema Dark/Light
-    7: {"scale": 0.86, "angle": -3, "x_off": 30},   # slot extra (não usado nas 7 telas atuais)
-    8: {"scale": 0.86, "angle": 0,  "x_off": 0},    # slot extra (não usado nas 7 telas atuais)
+    0: {"scale": 0.72, "angle": 0, "x_off": 0},  # Annual reading
+    1: {"scale": 0.72, "angle": 0, "x_off": 0},  # Life journeys
+    2: {"scale": 0.72, "angle": 0, "x_off": 0},  # Bible audio
+    3: {"scale": 0.72, "angle": 0, "x_off": 0},  # Verse insight
+    4: {"scale": 0.72, "angle": 0, "x_off": 0},  # Daily widget
+    5: {"scale": 0.72, "angle": 0, "x_off": 0},  # Focus reading
+    6: {"scale": 0.72, "angle": 0, "x_off": 0},  # Offline Bible
+    7: {"scale": 0.72, "angle": 0, "x_off": 0},  # Share verse
 }
 
+IOS_SLIDE_CONFIGS = {
+    index: SLIDE_CONFIGS[index]
+    for index in range(8)
+}
 def get_fonts(locale=None):
     # Para amárico, usar Kefa III (especializada em Ge'ez)
     if locale == "am":
@@ -102,7 +106,11 @@ def expand_bold_spans(text):
     "Hell- und Dunkelmodus" em alemão) não quebra linha e vaza pra fora do
     frame. Separar cada trecho em **tags** por palavra mantém a cor
     dourada em cada uma e deixa a quebra de linha normal funcionar."""
-    return re.sub(r'\*\*([^*]+)\*\*', lambda m: ' '.join(f'**{w}**' for w in m.group(1).split()), text)
+    return re.sub(
+        r'\*\*([^*]+)\*\*',
+        lambda m: ' '.join(f'**{w}**' for w in m.group(1).split(' ')),
+        text,
+    )
 
 def wrap_text(text, draw, font, max_width, is_rtl=False):
     import arabic_reshaper
@@ -212,7 +220,42 @@ def draw_text_block(canvas, headline, subheadline, f_h, f_s, locale=None):
 
     return (len(h_lines) * h_lh) + (len(s_lines) * s_lh) + gap
 
-def process_screenshot(locale, idx, headline, subheadline, input_path, output_path, platform="android"):
+def _build_device_layer(input_path, target_w, platform="android"):
+    screen = Image.open(input_path).convert("RGBA")
+    aspect = screen.height / screen.width
+    target_h = int(target_w * aspect)
+    screen = screen.resize((target_w, target_h), Image.LANCZOS)
+
+    if platform == "android":
+        radius = 45
+        border_col = (130, 130, 135)
+        light_col = (190, 190, 195)
+    else:
+        radius = 80
+        border_col = (210, 210, 215)
+        light_col = (245, 245, 250)
+
+    mask = Image.new('L', (target_w, target_h), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, target_w, target_h], radius=radius, fill=255)
+
+    device_layer = Image.new("RGBA", (target_w + 100, target_h + 100), (0, 0, 0, 0))
+    device_layer.paste(screen, (50, 50), mask)
+
+    # Android bezel is drawn outside the capture so the status bar is never covered.
+    grow = 22 if platform == "android" else 0
+    ImageDraw.Draw(device_layer).rounded_rectangle([50 - grow, 50 - grow, target_w + 50 + grow, target_h + 50 + grow], radius=radius + grow, outline=border_col, width=22)
+    ImageDraw.Draw(device_layer).rounded_rectangle([52 - grow, 52 - grow, target_w + 48 + grow, target_h + 48 + grow], radius=radius + grow, outline=light_col, width=3)
+
+    cam_x = (target_w + 100) // 2
+    if platform == "android":
+        ImageDraw.Draw(device_layer).ellipse([cam_x - 10, 80, cam_x + 10, 100], fill=(15, 15, 15))
+    elif os.environ.get("B365_HIDE_DYNAMIC_ISLAND") != "1":
+        island_w, island_h = 135, 38
+        ImageDraw.Draw(device_layer).rounded_rectangle([cam_x - (island_w // 2), 75, cam_x + (island_w // 2), 75 + island_h], radius=18, fill=(10, 10, 10))
+    return device_layer
+
+
+def process_screenshot(locale, idx, headline, subheadline, input_path, output_path, platform="android", secondary_input_path=None):
     canvas = Image.new('RGB', (WIDTH, HEIGHT))
     draw_brand_background(canvas)
 
@@ -222,75 +265,38 @@ def process_screenshot(locale, idx, headline, subheadline, input_path, output_pa
     device_y = TEXT_TOP_MARGIN + total_text_h + (ANCHOR_MARGIN // 2)
     if device_y > DEVICE_Y_MAX: device_y = DEVICE_Y_FALLBACK
 
-    if os.path.exists(input_path):
-        screen = Image.open(input_path).convert("RGBA")
-        conf = SLIDE_CONFIGS.get(idx, SLIDE_CONFIGS[0])
-        target_w = int(WIDTH * conf["scale"])
-        aspect = screen.height / screen.width
-        target_h = int(target_w * aspect)
-        screen = screen.resize((target_w, target_h), Image.LANCZOS)
-        
-        # MOLDURAS REAIS (IDENTIDADE APPLE VS GOOGLE)
-        if platform == "android":
-            radius = 45
-            # Titanium claro -- a versão escura (42,42,45) tinha só 1.38:1
-            # de contraste contra o novo fundo (DEEP_NAVY), quase some;
-            # esta passa de 5:1 e mantém a identidade "graphite" do Android
-            border_col = (130, 130, 135)
-            light_col = (190, 190, 195)
-        else:
-            radius = 80 # iPhone REAL arredondado
-            border_col = (210, 210, 215) # Silver Titanium
-            light_col = (245, 245, 250)
+    if secondary_input_path and os.path.exists(secondary_input_path) and os.path.exists(input_path):
+        # Back/left: real Home Screen with Widget (higher up so widget is 100% visible)
+        back_layer = _build_device_layer(input_path, int(WIDTH * 0.68), platform=platform)
+        back_layer = back_layer.rotate(-5, resample=Image.BICUBIC, expand=True)
+        canvas.paste(back_layer, ((WIDTH - back_layer.width) // 2 - 195, device_y), back_layer)
 
-        mask = Image.new('L', (target_w, target_h), 0)
-        ImageDraw.Draw(mask).rounded_rectangle([0, 0, target_w, target_h], radius=radius, fill=255)
-        
-        device_layer = Image.new("RGBA", (target_w + 100, target_h + 100), (0,0,0,0))
-        device_layer.paste(screen, (50, 50), mask)
-        
-        ImageDraw.Draw(device_layer).rounded_rectangle([50, 50, target_w+50, target_h+50], radius=radius, outline=border_col, width=22)
-        ImageDraw.Draw(device_layer).rounded_rectangle([52, 52, target_w+48, target_h+48], radius=radius, outline=light_col, width=3)
-        
-        cam_x = (target_w + 100) // 2
-        if platform == "android":
-            ImageDraw.Draw(device_layer).ellipse([cam_x-10, 80, cam_x+10, 100], fill=(15,15,15))
-        else:
-            # Dynamic Island REAL para iPhone
-            island_w, island_h = 135, 38
-            ImageDraw.Draw(device_layer).rounded_rectangle([cam_x-(island_w//2), 75, cam_x+(island_w//2), 75+island_h], radius=18, fill=(10,10,10))
-        
+        # Front/right: in-app Widgets screen (smaller zoom & lower so Home widget is 100% uncovered)
+        front_layer = _build_device_layer(secondary_input_path, int(WIDTH * 0.62), platform=platform)
+        front_layer = front_layer.rotate(2, resample=Image.BICUBIC, expand=True)
+        canvas.paste(front_layer, ((WIDTH - front_layer.width) // 2 + 215, device_y + 530), front_layer)
+    elif os.path.exists(input_path):
+        configs = IOS_SLIDE_CONFIGS if platform == "ios" else SLIDE_CONFIGS
+        conf = configs.get(idx, configs[0])
+        device_layer = _build_device_layer(input_path, int(WIDTH * conf["scale"]), platform=platform)
         if conf["angle"] != 0:
             device_layer = device_layer.rotate(conf["angle"], resample=Image.BICUBIC, expand=True)
-        
-        canvas.paste(device_layer, ((WIDTH-device_layer.width)//2 + conf["x_off"], device_y), device_layer)
+        canvas.paste(device_layer, ((WIDTH - device_layer.width) // 2 + conf["x_off"], device_y), device_layer)
 
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
-    canvas.save(output_path, quality=100, subsampling=0)
+    temporary_output = f"{output_path}.tmp.png"
+    canvas.save(temporary_output, quality=100, subsampling=0)
+    os.replace(temporary_output, output_path)
 
 def run_factory(target_platform=None, target_locale=None, target_slide=None):
     trans_path = os.path.join(APP_ROOT, "biblia365-translations.json")
     with open(trans_path, 'r') as f:
         translations = json.load(f)
 
-    def find_file(platform, folder, slide_idx):
-        possible_names = [
-            ["Home.png"],
-            ["Lista de Devocionais.png", "Versiculo do Dia.png", "Versículo do Dia.png"],
-            ["Leitura por Partes.png", "Devocional por Partes.png"],
-            ["Bíblia em Áudio.png", "Bíblia em Áudio.png"],
-            ["Biblia.png", "Bíblia.png"],
-            ["Compartilhar Versiculo.png", "Compartilhar Versículo.png"],
-            ["Tema Dark.png"],
-            ["Lista de Devocionais.png", "Lista de Devocionais (novo).png"]
-        ]
-        if slide_idx >= len(possible_names): return None
-        for name in possible_names[slide_idx]:
-            p = os.path.join(ASSETS_DIR, platform, folder, name)
-            if os.path.exists(p): return p
-            p_fb = os.path.join(ASSETS_DIR, "android", folder, name)
-            if os.path.exists(p_fb): return p_fb
-        return None
+    def find_file(platform, folder, slide_idx, total_slides):
+        # Slots are staged by scripts/store_assets/screenshot_plan.py in plan order.
+        path = os.path.join(ASSETS_DIR, platform, folder, f"slide_{slide_idx + 1}.png")
+        return path if os.path.exists(path) else None
 
     print(f"🚀 Fábrica Bíblia 365 (Filtro: {target_platform or 'Todas'} / {target_locale or 'Todos'} / slide {target_slide or 'todos'})...")
     
@@ -314,7 +320,7 @@ def run_factory(target_platform=None, target_locale=None, target_slide=None):
                 # Se --slide especificado, pula os outros (converte para 0-indexed)
                 if target_slide is not None and i != target_slide - 1:
                     continue
-                input_path = find_file(platform, folder_name, i)
+                input_path = find_file(platform, folder_name, i, len(slides))
                 if input_path:
                     output_path = os.path.join(BASE_OUTPUT_DIR, platform, locale, f"slide_{i+1}.png")
                     process_screenshot(locale, i, slide_text[0], slide_text[1], input_path, output_path, platform=platform)
